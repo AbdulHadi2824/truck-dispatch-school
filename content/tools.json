@@ -1,0 +1,386 @@
+[
+ {
+  "s": "Official US government sites",
+  "t": "SAFER Company Snapshot",
+  "f": "Look up any carrier or broker by USDOT, MC or name: status, phone, trucks",
+  "u": "https://safer.fmcsa.dot.gov",
+  "lv": "go",
+  "n": "May block Pakistan (403 error)"
+ },
+ {
+  "s": "Official US government sites",
+  "t": "SMS / Carrier Registration Details",
+  "f": "Safety record, and often the owner's email",
+  "u": "https://ai.fmcsa.dot.gov/SMS",
+  "lv": "go",
+  "n": ""
+ },
+ {
+  "s": "Official US government sites",
+  "t": "Licensing & Insurance (FMCSA Register)",
+  "f": "Authority and insurance; new authorities up to 15 May 2026",
+  "u": "https://li-public.fmcsa.dot.gov",
+  "lv": "care",
+  "n": "Older system, replaced step by step"
+ },
+ {
+  "s": "Official US government sites",
+  "t": "Motus",
+  "f": "FMCSA's new registration system; daily register from 25 May 2026",
+  "u": "https://motus.dot.gov",
+  "lv": "go",
+  "n": ""
+ },
+ {
+  "s": "Finding carriers (clients)",
+  "t": "CarrierSource",
+  "f": "Carrier directory by city and truck type",
+  "u": "https://www.carriersource.io",
+  "lv": "go",
+  "n": ""
+ },
+ {
+  "s": "Finding carriers (clients)",
+  "t": "dotsearch.io",
+  "f": "Quick lookup by MC, DOT or name",
+  "u": "",
+  "lv": "care",
+  "n": "Third party; confirm on SAFER"
+ },
+ {
+  "s": "Finding carriers (clients)",
+  "t": "Facebook groups",
+  "f": "Box truck, hotshot and dispatch groups. One student gets about 90% of clients here",
+  "u": "",
+  "lv": "care",
+  "n": "Many scammers"
+ },
+ {
+  "s": "Finding carriers (clients)",
+  "t": "Your own website",
+  "f": "Lets owners verify you; brought one student a client",
+  "u": "",
+  "lv": "go",
+  "n": ""
+ },
+ {
+  "s": "Finding carriers (clients)",
+  "t": "Fiverr",
+  "f": "Selling dispatch as a freelance service (in the course outline)",
+  "u": "https://www.fiverr.com",
+  "lv": "go",
+  "n": ""
+ },
+ {
+  "s": "Finding carriers (clients)",
+  "t": "43,000-number MC list",
+  "f": "Bulk calling file",
+  "u": "",
+  "lv": "care",
+  "n": "Unknown source; FMCSA data is free"
+ },
+ {
+  "s": "Load boards",
+  "t": "DAT One",
+  "f": "The largest board and the one to learn",
+  "u": "https://www.dat.com",
+  "lv": "go",
+  "n": "Official seat only"
+ },
+ {
+  "s": "Load boards",
+  "t": "DAT Trendlines",
+  "f": "Free average rates and load-to-truck maps",
+  "u": "https://www.dat.com/trendlines",
+  "lv": "go",
+  "n": ""
+ },
+ {
+  "s": "Load boards",
+  "t": "Truckstop",
+  "f": "Major board with broker credit data",
+  "u": "https://truckstop.com",
+  "lv": "go",
+  "n": ""
+ },
+ {
+  "s": "Load boards",
+  "t": "123Loadboard",
+  "f": "Cheaper board for small carriers",
+  "u": "https://www.123loadboard.com",
+  "lv": "go",
+  "n": ""
+ },
+ {
+  "s": "Load boards",
+  "t": "Trucker's Edge",
+  "f": "DAT's former entry-level board, now part of DAT One",
+  "u": "https://www.dat.com/load-boards/truckersedge/upgrade2-2",
+  "lv": "care",
+  "n": "Replaced"
+ },
+ {
+  "s": "Load boards",
+  "t": "Sylectus",
+  "f": "Expedited freight: vans and straight trucks",
+  "u": "https://www.sylectus.com",
+  "lv": "go",
+  "n": "Mostly for member carriers"
+ },
+ {
+  "s": "Load boards",
+  "t": "Doft",
+  "f": "Free board, about 3–4 searches a day per the video",
+  "u": "https://doft.com",
+  "lv": "care",
+  "n": "as yourself,  posing as a broker"
+ },
+ {
+  "s": "Load boards",
+  "t": "\"Secret Cube\" (unclear)",
+  "f": "All-in-one board mixing DAT, Truckstop, Sylectus and Doft",
+  "u": "",
+  "lv": "care",
+  "n": "Ask for proof it's licensed"
+ },
+ {
+  "s": "Load boards",
+  "t": "\"DAT December offer\"",
+  "f": "Dealer DAT for PKR 6,500 with extra buttons and a scraper",
+  "u": "",
+  "lv": "stop",
+  "n": "Looks like a shared login"
+ },
+ {
+  "s": "Load boards",
+  "t": "Highway",
+  "f": "Carrier identity checks used by brokers; appears as a feature in the DAT offer",
+  "u": "https://highway.com",
+  "lv": "go",
+  "n": "The carrier must own the account"
+ },
+ {
+  "s": "Checking brokers",
+  "t": "RTS Pro",
+  "f": "Broker credit rating, days to pay, contact details",
+  "u": "https://www.rtspro.com",
+  "lv": "go",
+  "n": "Through a real account"
+ },
+ {
+  "s": "Checking brokers",
+  "t": "RTS factoring",
+  "f": "Factoring company one student used for a client",
+  "u": "https://www.rtsinc.com",
+  "lv": "go",
+  "n": "Carrier signs up"
+ },
+ {
+  "s": "Checking brokers",
+  "t": "TrueHaul",
+  "f": "Student-made app: load profit, broker check, exit scores",
+  "u": "https://truehaul.dpdns.org",
+  "lv": "care",
+  "n": "New, on a free subdomain. No client data. The video's link is a referral link"
+ },
+ {
+  "s": "Phone, email and office",
+  "t": "RingCentral",
+  "f": "US business phone with calls and texts",
+  "u": "https://www.ringcentral.com",
+  "lv": "go",
+  "n": "In your own name"
+ },
+ {
+  "s": "Phone, email and office",
+  "t": "Vendor dialers",
+  "f": "Cheap US numbers from resellers",
+  "u": "",
+  "lv": "care",
+  "n": "The vendor controls your number"
+ },
+ {
+  "s": "Phone, email and office",
+  "t": "Gmail",
+  "f": "Separate work inbox",
+  "u": "https://mail.google.com",
+  "lv": "go",
+  "n": "Real details, two-step login"
+ },
+ {
+  "s": "Phone, email and office",
+  "t": "WhatsApp (US number)",
+  "f": "Messaging some clients; can't replace a dialer",
+  "u": "",
+  "lv": "care",
+  "n": ""
+ },
+ {
+  "s": "Phone, email and office",
+  "t": "Google Maps / Street View",
+  "f": "Distances, routes, town size",
+  "u": "https://maps.google.com",
+  "lv": "go",
+  "n": ""
+ },
+ {
+  "s": "Phone, email and office",
+  "t": "4menearme.com (spelling from captions)",
+  "f": "US time-zone map",
+  "u": "",
+  "lv": "care",
+  "n": "Any time-zone map works"
+ },
+ {
+  "s": "Phone, email and office",
+  "t": "Adobe Acrobat Reader",
+  "f": "Filling PDF packets",
+  "u": "https://get.adobe.com/reader",
+  "lv": "go",
+  "n": "Not for signing as others"
+ },
+ {
+  "s": "Phone, email and office",
+  "t": "Free invoice generator",
+  "f": "Making invoices online",
+  "u": "",
+  "lv": "care",
+  "n": "Use a spreadsheet; no bank details online"
+ },
+ {
+  "s": "Phone, email and office",
+  "t": "Google Sheets",
+  "f": "Tracking income and loads",
+  "u": "https://sheets.google.com",
+  "lv": "go",
+  "n": ""
+ },
+ {
+  "s": "Phone, email and office",
+  "t": "HubSpot CRM",
+  "f": "Tracking leads and follow-ups",
+  "u": "https://www.hubspot.com",
+  "lv": "go",
+  "n": "Has a free plan"
+ },
+ {
+  "s": "Phone, email and office",
+  "t": "ChatGPT / AI",
+  "f": "Drafting scripts and polite emails",
+  "u": "https://chatgpt.com",
+  "lv": "go",
+  "n": "Never paste client documents"
+ },
+ {
+  "s": "Phone, email and office",
+  "t": "Translator keyboard",
+  "f": "Texting Spanish-speaking drivers",
+  "u": "",
+  "lv": "go",
+  "n": ""
+ },
+ {
+  "s": "Phone, email and office",
+  "t": "Windows split screen",
+  "f": "Script beside carrier details",
+  "u": "",
+  "lv": "go",
+  "n": ""
+ },
+ {
+  "s": "VPNs and temporary identities",
+  "t": "Urban VPN",
+  "f": "Free VPN extension",
+  "u": "",
+  "lv": "stop",
+  "n": "Reported collecting AI chats"
+ },
+ {
+  "s": "VPNs and temporary identities",
+  "t": "VPN USA, VPN Bridge/\"Beech\" (unclear)",
+  "f": "Free VPN extensions",
+  "u": "",
+  "lv": "stop",
+  "n": "Unknown operators"
+ },
+ {
+  "s": "VPNs and temporary identities",
+  "t": "Planet VPN",
+  "f": "VPN for opening SAFER",
+  "u": "",
+  "lv": "care",
+  "n": "Research first; prefer one reputable paid VPN"
+ },
+ {
+  "s": "VPNs and temporary identities",
+  "t": "temp-mail.org",
+  "f": "Throwaway email",
+  "u": "",
+  "lv": "stop",
+  "n": "For repeat trials or client work"
+ },
+ {
+  "s": "VPNs and temporary identities",
+  "t": "temp-number.com",
+  "f": "Public throwaway US numbers",
+  "u": "",
+  "lv": "stop",
+  "n": "Anyone can read the codes"
+ },
+ {
+  "s": "Getting paid",
+  "t": "Payoneer",
+  "f": "Receiving from US clients in Pakistan",
+  "u": "https://www.payoneer.com",
+  "lv": "go",
+  "n": "Own name, true invoices"
+ },
+ {
+  "s": "Getting paid",
+  "t": "JazzCash",
+  "f": "Withdrawing from Payoneer in small amounts",
+  "u": "https://www.jazzcash.com.pk",
+  "lv": "go",
+  "n": ""
+ },
+ {
+  "s": "Getting paid",
+  "t": "SadaPay / SadaBiz",
+  "f": "Business payment links",
+  "u": "https://sadapay.pk",
+  "lv": "care",
+  "n": "Closed to new users when recorded"
+ },
+ {
+  "s": "Getting paid",
+  "t": "Wise",
+  "f": "Business account; the video says with an LLC's EIN",
+  "u": "https://wise.com",
+  "lv": "go",
+  "n": "Check features for Pakistan"
+ },
+ {
+  "s": "Getting paid",
+  "t": "Stripe",
+  "f": "Card payments for a US LLC",
+  "u": "https://stripe.com",
+  "lv": "care",
+  "n": "Needs a real company"
+ },
+ {
+  "s": "Getting paid",
+  "t": "PayPal, Cash App, Zelle, Apple Pay, Google Pay",
+  "f": "US payment apps",
+  "u": "",
+  "lv": "stop",
+  "n": "Through somebody else's account"
+ },
+ {
+  "s": "Getting paid",
+  "t": "Comcheck",
+  "f": "Broker codes for lumper fees and fuel advances",
+  "u": "",
+  "lv": "go",
+  "n": "Goes to the driver"
+ }
+]

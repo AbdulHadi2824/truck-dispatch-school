@@ -1,0 +1,74 @@
+[
+ [
+  "MC / USDOT",
+  "Operating authority number / safety ID number"
+ ],
+ [
+  "COI",
+  "Certificate of insurance"
+ ],
+ [
+  "NOA",
+  "Notice telling brokers to pay the factoring company"
+ ],
+ [
+  "BOL / POD",
+  "Bill of lading / the signed version proving delivery"
+ ],
+ [
+  "Rate con",
+  "Rate confirmation, the contract for one load"
+ ],
+ [
+  "RPM",
+  "Rate per mile"
+ ],
+ [
+  "Deadhead (DH)",
+  "Miles driven empty"
+ ],
+ [
+  "OTR",
+  "Over the road, long distance"
+ ],
+ [
+  "Backhaul",
+  "The load that brings a truck back"
+ ],
+ [
+  "LTL / partial, FTL",
+  "Part-truck load, full truck load"
+ ],
+ [
+  "TONU",
+  "Truck ordered, not used: cancellation fee"
+ ],
+ [
+  "Detention / layover",
+  "Pay for waiting hours / overnight"
+ ],
+ [
+  "Lumper",
+  "Paid loader or unloader"
+ ],
+ [
+  "FCFS",
+  "First come, first served"
+ ],
+ [
+  "ELD / HOS",
+  "Electronic logbook / hours-of-service rules"
+ ],
+ [
+  "Factoring",
+  "Selling an invoice for fast cash"
+ ],
+ [
+  "Double brokering",
+  "Illegally passing a load to another carrier or broker"
+ ],
+ [
+  "LG / PJ",
+  "Liftgate / pallet jack"
+ ]
+]

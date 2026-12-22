@@ -1,0 +1,117 @@
+/* Colours: edit design/tokens.json first, then mirror the change here. */
+:root {
+  color-scheme: light;
+  --bg: #ffffff;
+  --ink: #16211d;
+  --mute: #51605a;
+  --line: #cbd3cd;
+  --panel: #f0f3ee;
+  --sign: #00573f;
+  --signd: #003f2e;
+  --asphalt: #2b3133;
+  --go: #00694b;
+  --gobg: #dcefe5;
+  --info: #14509c;
+  --infobg: #e3ecf8;
+  --warn: #ffc72c;
+  --warnbg: #fff1c2;
+  --warnink: #5f4700;
+  --work: #f07d1a;
+  --workbg: #ffe6d1;
+  --workink: #8a3c00;
+  --stop: #b01c2e;
+  --stopbg: #fbe3e5;
+  --stopink: #9b1526;
+}
+:root[data-night] {
+  color-scheme: dark;
+  --bg: #14181a;
+  --ink: #eef2ee;
+  --mute: #a9b6b0;
+  --line: #3a4542;
+  --panel: #1f2628;
+  --go: #6fd3a8;
+  --gobg: #17362b;
+  --info: #9cc4f5;
+  --infobg: #1b2c42;
+  --warnbg: #3b3215;
+  --warnink: #ffd968;
+  --workbg: #40280f;
+  --workink: #ffb67d;
+  --stopbg: #45191f;
+  --stopink: #ffa8ae;
+}
+a,
+button {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: 'Overpass Variable', Overpass, 'Segoe UI', Arial, sans-serif;
+}
+main:focus {
+  outline: none;
+}
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid var(--info);
+  outline-offset: 3px;
+}
+header :focus-visible {
+  outline-color: #ffffff;
+}
+@keyframes fall {
+  from {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translate(14px, 25%);
+  }
+  to {
+    transform: translateY(50%);
+  }
+}
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px;
+  flex: 1 1 320px;
+}
+.nav a {
+  display: inline-flex;
+  align-items: center;
+  box-sizing: border-box;
+  font-size: 17px;
+  font-weight: 700;
+  min-height: 44px;
+  padding: 4px 13px;
+  border-radius: 7px;
+  border: 2px solid transparent;
+  color: #ffffff;
+  text-decoration: none;
+}
+.nav a.active {
+  border-color: #ffffff;
+  background: var(--sign);
+}
+@media (max-width: 700px) {
+  .nav {
+    order: 3;
+    flex-basis: 100%;
+    margin-left: -13px;
+  }
+  .night {
+    margin-left: auto;
+    font-size: 15px !important;
+    padding: 4px 9px !important;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sky {
+    animation: none !important;
+  }
+}

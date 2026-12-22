@@ -1,0 +1,156 @@
+[
+ {
+  "lv": "stop",
+  "t": "Signing as the carrier's owner",
+  "v": [
+   12
+  ],
+  "a": "in Acrobat, type the owner's name, create a signature for them, place and date it. Initials boxes get your pseudonym's initials. The title is \"Owner\".",
+  "d": "without authority this is forgery, on a contract that decides who pays when cargo is lost.",
+  "i": "send it to the owner to e-sign, or hold a written power of attorney and sign your own real name \"as authorised agent for [Carrier]\"."
+ },
+ {
+  "lv": "stop",
+  "t": "Renting a W-9 or an LLC",
+  "v": [
+   25,
+   29
+  ],
+  "a": "if you have no company, rent the W-9 or LLC of one that's working, or buy one from the course seller. When a client wants proof, email the W-9.",
+  "d": "a W-9 is a US tax form certified under penalty of perjury. Using another company's to pass as yours is misrepresentation, and income can be reported against the wrong taxpayer.",
+  "i": "say you're an independent dispatcher. A non-US individual generally provides a W-8BEN, not a W-9."
+ },
+ {
+  "lv": "stop",
+  "t": "Receiving money through other people's accounts",
+  "v": [
+   21
+  ],
+  "a": "use a US relative's LLC with PayPal, Cash App or Zelle, or a \"trusted vendor's\" account for 10–15%. The video offers a personal Zelle account.",
+  "d": "this is how money mules operate. The holder can keep your money, accounts get frozen, and you have no proof of income.",
+  "i": "an account in your own name (Payoneer or Wise, subject to current availability)."
+ },
+ {
+  "lv": "stop",
+  "t": "Splitting payments to avoid review",
+  "v": [
+   21
+  ],
+  "a": "without a company, don't take more than $150 at once. Break $500 into four payments of $125 so nobody asks where the money came from.",
+  "d": "deliberately splitting payments to avoid checks is a classic money-laundering signal and makes a freeze more likely.",
+  "i": "one invoice per week for the true amount, with your agreement and rate cons ready to show."
+ },
+ {
+  "lv": "stop",
+  "t": "MC leasing",
+  "v": [
+   32
+  ],
+  "a": "place truck owners who have a new MC, or none, under an older company's MC for 13–22%. Take insurance money up front, hold one or two loads' pay, settle weekly.",
+  "d": "FMCSA says MC numbers can't be rented and will revoke them. You could be holding drivers' money inside an illegal set-up.",
+  "i": "refer the owner to an established carrier that leases on owner-operators under 49 CFR Part 376. That rule requires exclusive carrier control, and for percentage pay, a copy of the rated freight bill. Let the carrier handle all money."
+ },
+ {
+  "lv": "stop",
+  "t": "Endless free trials with fake identities",
+  "v": [
+   18
+  ],
+  "a": "join RTS Pro with a temporary email, a temporary US number and any name. When the 15-day trial ends, repeat.",
+  "d": "false sign-ups breach the terms, and public inboxes can be read by strangers.",
+  "i": "ask your carrier's factoring company for its free broker checks, and use FMCSA's public data."
+ },
+ {
+  "lv": "stop",
+  "t": "Fake loads",
+  "v": [
+   13
+  ],
+  "a": "\"you shouldn't, but people do\" make up a load with an attractive rate so the driver says yes.",
+  "d": "fraud on the person you want to work for.",
+  "i": "send a real posting, with the time you saw it, and say it may go."
+ },
+ {
+  "lv": "risky",
+  "t": "Cheap or shared load boards",
+  "v": [
+   33,
+   15
+  ],
+  "a": "buy DAT from a dealer for PKR 6,500–12,000, with extra buttons and a carrier scraper, or use an all-in-one board given to \"trusted dispatchers\".",
+  "d": "DAT bans shared logins and scraping extensions. Access can vanish mid-load, and the seller may see your data.",
+  "i": "free boards while learning. Then a seat on your carrier's account, or your own: DAT's plans start at $59 a month."
+ },
+ {
+  "lv": "risky",
+  "t": "False claims on sales calls",
+  "v": [
+   8,
+   20,
+   26,
+   14
+  ],
+  "a": "say you have broker connections though \"of course you don't\"; that you're based in Georgia; that you have years of experience in Texas; that you're \"not a dispatcher\"; that rates will be at least 15% higher; that loads come directly from shippers.",
+  "d": "clients leave when they find out, and false statements that win a contract can be treated as fraud. \"Direct from shippers\" also suggests illegal brokering.",
+  "i": "the script in section 6. Honest and specific beats impressive and false."
+ },
+ {
+  "lv": "risky",
+  "t": "Signing up to Doft as a broker",
+  "v": [
+   23
+  ],
+  "a": "register as \"Shipper or Broker\" with a temporary email to see trucks and call them.",
+  "d": "a false role and likely breach of terms; Doft's terms restrict commercial use of the service without its consent.",
+  "i": "ask Doft for permission, or use FMCSA inspection data to find active carriers."
+ },
+ {
+  "lv": "risky",
+  "t": "Free VPN extensions",
+  "v": [
+   1
+  ],
+  "a": "install three free VPN extensions because they often stop working, and use them to open SAFER.",
+  "d": "in December 2025 researchers reported that Urban VPN, one of those named, was collecting users' AI chats. You'll be handling tax and bank papers in that browser.",
+  "i": "remove them. Use one reputable paid VPN if a US government site blocks Pakistan, and never use it to claim you're in the US."
+ },
+ {
+  "lv": "risky",
+  "t": "Preparing and sending the carrier's invoices yourself",
+  "v": [
+   6
+  ],
+  "a": "build the invoice with the carrier's bank details and email it to the broker.",
+  "d": "billing and touching the payment flow are among the things FMCSA weighs when deciding if you're really a broker. Bank details in free web tools can leak.",
+  "i": "prepare a draft and let the carrier or factor send it."
+ },
+ {
+  "lv": "care",
+  "t": "Fake name and invented details",
+  "v": [
+   1,
+   2
+  ],
+  "a": "use \"Michael\" or \"Joe Backer\", with any date of birth.",
+  "d": "a call name is common, but false account details can lock you out, and a false name on a contract is misrepresentation.",
+  "i": "a nickname on calls if you like; your real name on accounts, contracts and payments."
+ },
+ {
+  "lv": "care",
+  "t": "US LLC in a \"tax-free\" state",
+  "v": [
+   21
+  ],
+  "a": "choose Wyoming or New Mexico and pay no tax.",
+  "d": "a foreign-owned single-member LLC must file Form 5472 yearly. The IRS penalty is $25,000. Pakistani tax still applies.",
+  "i": "no LLC until income is steady, then ask a tax adviser who knows both countries."
+ },
+ {
+  "lv": "care",
+  "t": "Recording and publishing calls",
+  "v": [],
+  "a": "many lessons use recorded client calls.",
+  "d": "states including California, Florida and Pennsylvania need everyone's consent.",
+  "i": "ask first, or practise with friends."
+ }
+]

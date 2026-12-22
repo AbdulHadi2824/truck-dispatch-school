@@ -1,0 +1,157 @@
+[
+ {
+  "n": 1,
+  "t": "Geography and time",
+  "v": [
+   5
+  ],
+  "k": [
+   "48 states and their two-letter codes, especially the A's and M's.",
+   "Eastern → Central → Mountain → Pacific, one hour apart. Some states are split, so check the city.",
+   "Learn big freight cities: Atlanta, Chicago, Dallas, Houston, Memphis, Indianapolis, Los Angeles, Laredo, Savannah."
+  ],
+  "q": "label a blank US map, and convert 2:30 pm in Denver to New York and Karachi time. (Karachi is 10 hours ahead of New York in winter, 9 in summer.)"
+ },
+ {
+  "n": 2,
+  "t": "Trucks and equipment",
+  "v": [
+   9,
+   23
+  ],
+  "k": [
+   "Box truck, hotshot, dry van, reefer, flatbed, power only.",
+   "Use realistic weights: 26 ft box truck usually under 10,000 lb, dry van 43,000–45,000, reefer 40,000–44,000, flatbed 45,000–48,000. The video's figures are too high.",
+   "Start with box trucks. Avoid cargo and sprinter vans: few loads, unhappy owners."
+  ],
+  "q": "given a load of 12 pallets, 9,500 lb, dock pickup, no dock at delivery: which truck and what equipment?"
+ },
+ {
+  "n": 3,
+  "t": "Documents",
+  "v": [
+   4,
+   11,
+   6,
+   12
+  ],
+  "k": [
+   "BOL signed by the receiver = POD. No POD, no payment.",
+   "Factoring: the carrier is paid in 1–2 days minus a fee (usually 3–5%). The NOA redirects payment to the factor.",
+   "These papers contain tax IDs and bank details. Store them encrypted, with two-step login."
+  ],
+  "q": "fill in a blank broker packet with invented data, leaving signatures empty."
+ },
+ {
+  "n": 4,
+  "t": "Finding a load",
+  "v": [
+   15,
+   10,
+   34
+  ],
+  "k": [
+   "Fields: origin, deadhead, destination, equipment, length, weight, full/partial, age of posting.",
+   "Real rate per mile = pay ÷ (loaded + empty miles).",
+   "Exit check: search for loads out of the destination first.",
+   "Route check: weather and road conditions.",
+   "Partials can be stacked only if every rate con allows it."
+  ],
+  "q": "$1,100 for 328 loaded miles with 90 empty miles. (Answer: $2.63, not $3.35.)"
+ },
+ {
+  "n": 5,
+  "t": "Booking and negotiating",
+  "v": [
+   16,
+   3
+  ],
+  "k": [
+   "Ask: still available? → pickup and delivery windows → weight, length, commodity → special equipment → rate → name and MC.",
+   "Always make one counter-offer, with a reason.",
+   "Read the rate con against your notes. Never accept \"sign now, we'll correct it later\"."
+  ],
+  "q": "role-play five calls with a friend, recording yourselves."
+ },
+ {
+  "n": 6,
+  "t": "Checking brokers and avoiding scams",
+  "v": [
+   18,
+   31
+  ],
+  "k": [
+   "MC number active on FMCSA, with broker authority and bond.",
+   "Email domain matches the broker's real website, letter by letter.",
+   "You phone the number on the official website and confirm the load.",
+   "Credit score and days to pay are acceptable (80 is a sensible minimum).",
+   "Rate is believable. Far above market = stop."
+  ],
+  "q": "explain why a $9,200 California–Virginia hotshot load should worry you."
+ },
+ {
+  "n": 7,
+  "t": "Rules you must not break",
+  "v": [
+   11
+  ],
+  "k": [
+   "Dispatcher or broker? FMCSA's 2023 guidance treats you as the carrier's agent when you have a written agreement, are paid by the carrier, stay out of the broker's payment flow, don't deal with shippers, and don't shop one load around several carriers. Otherwise you may need broker authority. Read it",
+   "Driving hours: 11 driving hours inside a 14-hour window, after 10 hours off; 30-minute break after 8 hours' driving. FMCSA summary (The video says 10 hours' driving, which is wrong.)",
+   "MC numbers can't be rented or sold. FMCSA, March 2026"
+  ],
+  "q": "write in five lines why you are a dispatcher and not a broker."
+ },
+ {
+  "n": 8,
+  "t": "Finding carriers",
+  "v": [
+   7,
+   22,
+   23
+  ],
+  "k": [
+   "Use Motus for registrations from 25 May 2026, the older FMCSA register for earlier dates.",
+   "Target box trucks and hotshots with an MC 4–12 months old.",
+   "CarrierSource: search small towns, not big cities.",
+   "Facebook groups and a simple website also worked for students."
+  ],
+  "q": "build a clean list of 50 carriers: name, MC, state, truck count, phone, local time."
+ },
+ {
+  "n": 9,
+  "t": "Sales calls",
+  "v": [
+   8,
+   13,
+   19,
+   20,
+   26,
+   14,
+   30
+  ],
+  "k": [
+   "Ask first, pitch second. Find one real problem.",
+   "\"Not now\" means book a date. Follow up politely.",
+   "Good hours: about 12–2 pm Eastern.",
+   "The video's targets range from 60–70 to 100–150 calls a day."
+  ],
+  "q": "give your honest sales pitch without reading, and answer \"I already have a dispatcher\"."
+ },
+ {
+  "n": 10,
+  "t": "After booking, problems and payment",
+  "v": [
+   17,
+   21,
+   25,
+   29
+  ],
+  "k": [
+   "TONU, detention, layover and lumper are paid only if they are on the rate con and documented.",
+   "Tell the broker early when something goes wrong.",
+   "Invoice the carrier weekly. Don't let unpaid weeks build up."
+  ],
+  "q": "write the email you'd send when a truck breaks down two hours before pickup."
+ }
+]

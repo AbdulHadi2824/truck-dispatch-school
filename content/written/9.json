@@ -1,0 +1,166 @@
+{
+ "read": "4 min read",
+ "intro": "Every load asks for a certain kind of truck. This lesson covers the main types, what each one can really carry, and which to start with.",
+ "words": [
+  "LG / PJ",
+  "OTR",
+  "LTL / partial, FTL"
+ ],
+ "marks": [
+  [
+   "0:00",
+   "Truck types",
+   0,
+   "There are box trucks, dry vans, reefers, flatbeds and hotshots. Box trucks are the ones you will meet most often when calling.",
+   "ok",
+   "Start with box trucks. Their owners are easier to reach, and there is steady work."
+  ],
+  [
+   "3:58",
+   "Holding freight still",
+   238,
+   "Drivers use straps, load bars, chains and padding. Flatbeds also need tarps to cover the load.",
+   "ok",
+   "Ask what the driver carries before you book. A missing strap can cost the load."
+  ],
+  [
+   "4:44",
+   "Doors",
+   284,
+   "Box trucks have roll-up or swing doors. Swing doors use the full opening.",
+   "ok",
+   "This matters for tall freight. Ask for the door height, not just the truck height."
+  ],
+  [
+   "6:00",
+   "Weight",
+   360,
+   "Always ask the driver: how much weight can you carry?",
+   "care",
+   "Ask every time. Some weights in the video are too high, and an overweight truck can be fined."
+  ]
+ ],
+ "blocks": [
+  [
+   "h",
+   "The six types you will hear about"
+  ],
+  [
+   "t",
+   [
+    "Truck",
+    "What it is",
+    "Realistic weight"
+   ],
+   [
+    [
+     "Box truck, 26 ft",
+     "Cab and box in one piece. Often needs a liftgate and pallet jack.",
+     "Under 10,000 lb"
+    ],
+    [
+     "Dry van, 53 ft",
+     "A closed trailer for boxed or palletised goods.",
+     "43,000 to 45,000 lb"
+    ],
+    [
+     "Reefer, 53 ft",
+     "A refrigerated trailer for food and medicine.",
+     "40,000 to 44,000 lb"
+    ],
+    [
+     "Flatbed, 48 or 53 ft",
+     "An open trailer for steel, timber and machines.",
+     "45,000 to 48,000 lb"
+    ],
+    [
+     "Hotshot, 30 or 40 ft",
+     "A large pickup pulling a flat trailer. Loads with ramps.",
+     "Ask the driver"
+    ],
+    [
+     "Power only",
+     "The front part alone. It pulls somebody else’s trailer.",
+     "Depends on the trailer"
+    ]
+   ]
+  ],
+  [
+   "c",
+   "These weights differ from the video",
+   "The video gives up to 53,000 lb for long trailers. A loaded US truck may usually weigh 80,000 lb in total, including the truck itself, so the freight has to be lighter. A longer trailer is heavier and carries less, not more."
+  ],
+  [
+   "h",
+   "Liftgates, pallet jacks and docks"
+  ],
+  [
+   "p",
+   "A dock is a raised platform level with the truck floor, so a forklift can drive straight in. Many small shops don’t have one. Then the truck needs a liftgate, a small platform that lowers freight to the ground, and a pallet jack to roll it."
+  ],
+  [
+   "x",
+   "12 pallets, 9,500 lb, dock at pickup, no dock at delivery",
+   "A 26 ft box truck holds 12 pallets, and 9,500 lb is just under its usual limit. Because the delivery has no dock, the truck needs a liftgate and a pallet jack. Ask the driver to confirm all three before you book."
+  ],
+  [
+   "h",
+   "Which one to start with"
+  ],
+  [
+   "p",
+   "Start with box trucks. Avoid cargo vans and sprinter vans: there are few loads for them, and their owners are often unhappy before you even call. Reefers pay more, but their owners are harder to win as a beginner."
+  ],
+  [
+   "h",
+   "Ask every new carrier"
+  ],
+  [
+   "l",
+   [
+    "What type of truck, and how long inside?",
+    "How much weight can you carry, from your own scale ticket?",
+    "Do you have a liftgate and a pallet jack?",
+    "Which doors, and how high is the opening?",
+    "Which states do you like, and which do you avoid?"
+   ]
+  ]
+ ],
+ "quiz": [
+  [
+   "12 pallets, 9,500 lb, no dock at delivery. Which truck?",
+   [
+    "Hotshot",
+    "26 ft box truck with a liftgate",
+    "53 ft flatbed"
+   ],
+   1,
+   "It fits, and the liftgate lowers the freight to the ground."
+  ],
+  [
+   "Does a longer trailer carry more weight?",
+   [
+    "Yes, always",
+    "No, it’s heavier itself",
+    "Only when refrigerated"
+   ],
+   1,
+   "The 80,000 lb limit includes the truck and trailer."
+  ],
+  [
+   "What does power only mean?",
+   [
+    "An electric truck",
+    "No driver included",
+    "The truck pulls someone else’s trailer"
+   ],
+   2,
+   "The carrier brings the front part and hooks up to a trailer that’s already there."
+  ]
+ ],
+ "next": [
+  "Learn the words of the job with flashcards.",
+  "Open flashcards",
+  "flashcards"
+ ]
+}

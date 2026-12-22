@@ -1,0 +1,348 @@
+[
+ {
+  "n": 1,
+  "w": 1,
+  "wt": "The language of the job",
+  "t": "Is this for me?",
+  "v": [
+   28,
+   27
+  ],
+  "r": "dispatcher job adverts in your city and their pay",
+  "do": "write down your savings, the hours you have, and the date you would stop",
+  "f": "you have a written budget and a date to stop"
+ },
+ {
+  "n": 2,
+  "w": 1,
+  "wt": "The language of the job",
+  "t": "The big picture",
+  "v": [
+   1,
+   3
+  ],
+  "r": "shipper, broker, carrier, dispatcher, factor",
+  "do": "draw who pays whom",
+  "f": "you can explain it in English in two minutes"
+ },
+ {
+  "n": 3,
+  "w": 1,
+  "wt": "The language of the job",
+  "t": "States and time zones",
+  "v": [
+   5
+  ],
+  "r": "states split between two zones; Arizona and daylight saving",
+  "do": "make 48 flashcards",
+  "f": "35 of 48 correct (48 by Day 7)"
+ },
+ {
+  "n": 4,
+  "w": 1,
+  "wt": "The language of the job",
+  "t": "Trucks",
+  "v": [
+   9
+  ],
+  "r": "the US 80,000 lb limit; photos of each trailer type",
+  "do": "a one-page table of size, real weight, equipment, typical freight",
+  "f": "you can match ten sample loads to a truck"
+ },
+ {
+  "n": 5,
+  "w": 1,
+  "wt": "The language of the job",
+  "t": "The dispatcher's duties",
+  "v": [
+   11
+  ],
+  "r": "FMCSA hours-of-service summary",
+  "do": "plan a legal 1,000-mile trip with breaks",
+  "f": "you can explain 11 hours, 14 hours and the 30-minute break"
+ },
+ {
+  "n": 6,
+  "w": 2,
+  "wt": "Documents and rules",
+  "t": "Carrier documents",
+  "v": [
+   4
+  ],
+  "r": "blank W-9 on irs.gov; sample COI",
+  "do": "label what each document proves",
+  "f": "you can list all four from memory"
+ },
+ {
+  "n": 7,
+  "w": 2,
+  "wt": "Documents and rules",
+  "t": "Rate con, BOL, POD, invoice",
+  "v": [
+   6
+  ],
+  "r": "three sample rate cons online",
+  "do": "build an invoice in a spreadsheet with made-up data",
+  "f": "you can find rate, stops and dates in 60 seconds"
+ },
+ {
+  "n": 8,
+  "w": 2,
+  "wt": "Documents and rules",
+  "t": "Carrier packets",
+  "v": [
+   12
+  ],
+  "r": "limited power of attorney; e-signature tools",
+  "do": "fill in a sample packet, signatures blank",
+  "f": "complete in 15 minutes with no errors"
+ },
+ {
+  "n": 9,
+  "w": 2,
+  "wt": "Documents and rules",
+  "t": "Dispatcher or broker?",
+  "v": [
+   32
+  ],
+  "r": "Read FMCSA guidance, and the notice on leasing MC numbers",
+  "do": "write your own list of ten things you won't do",
+  "f": "you can say why you need no broker authority"
+ },
+ {
+  "n": 10,
+  "w": 2,
+  "wt": "Documents and rules",
+  "t": "Your agreement",
+  "v": [],
+  "r": "three sample dispatch agreements",
+  "do": "draft your own one-page agreement",
+  "f": "a friend understands it without help"
+ },
+ {
+  "n": 11,
+  "w": 3,
+  "wt": "Loads and brokers",
+  "t": "Load board fields",
+  "v": [
+   15
+  ],
+  "r": "DAT and Truckstop's own tutorials",
+  "do": "define every field on a posting",
+  "f": "you can read a posting aloud in plain English"
+ },
+ {
+  "n": 12,
+  "w": 3,
+  "wt": "Loads and brokers",
+  "t": "Rates and markets",
+  "v": [
+   34
+  ],
+  "r": "DAT Trendlines for van, reefer and flatbed",
+  "do": "list five strong and five weak states today",
+  "f": "you can explain load-to-truck ratio"
+ },
+ {
+  "n": 13,
+  "w": 3,
+  "wt": "Loads and brokers",
+  "t": "Profit calculator",
+  "v": [],
+  "r": "diesel price, box truck miles per gallon, cost per mile",
+  "do": "a spreadsheet with loaded and empty miles, fuel, your fee, driver's net",
+  "f": "it gives $2.63 a mile for $1,100 over 328 + 90 miles"
+ },
+ {
+  "n": 14,
+  "w": 3,
+  "wt": "Loads and brokers",
+  "t": "Booking",
+  "v": [
+   10,
+   16
+  ],
+  "do": "write your broker questions on one card",
+  "f": "you've role-played three calls"
+ },
+ {
+  "n": 15,
+  "w": 3,
+  "wt": "Loads and brokers",
+  "t": "Negotiating",
+  "v": [],
+  "r": "\"freight broker negotiation\" examples",
+  "do": "write five counter-offers, each with a reason",
+  "f": "you can counter without saying \"um\""
+ },
+ {
+  "n": 16,
+  "w": 3,
+  "wt": "Loads and brokers",
+  "t": "Checking brokers",
+  "v": [
+   18
+  ],
+  "do": "look up five brokers on FMCSA; compare website, phone and domain",
+  "f": "you can check a broker in five minutes"
+ },
+ {
+  "n": 17,
+  "w": 3,
+  "wt": "Loads and brokers",
+  "t": "Scams",
+  "v": [
+   31
+  ],
+  "r": "double brokering, lookalike domains, fake dispatch tools",
+  "do": "make a red-flag checklist",
+  "f": "you can name eight red flags"
+ },
+ {
+  "n": 18,
+  "w": 4,
+  "wt": "Problems, tools and getting paid",
+  "t": "When things go wrong",
+  "v": [
+   17
+  ],
+  "do": "write emails for a breakdown, detention and TONU",
+  "f": "each is under 100 words and polite"
+ },
+ {
+  "n": 19,
+  "w": 4,
+  "wt": "Problems, tools and getting paid",
+  "t": "Full practice load",
+  "v": [],
+  "do": "with a friend as broker: search, check, call, rate con, tracking updates, POD, invoice",
+  "f": "every box on the load checklist is ticked"
+ },
+ {
+  "n": 20,
+  "w": 4,
+  "wt": "Problems, tools and getting paid",
+  "t": "Getting paid, legally",
+  "v": [
+   21
+  ],
+  "r": "Payoneer and Wise rules on their own sites; PSEB registration",
+  "do": "choose one method in your own name",
+  "f": "you know its fees, limits and documents"
+ },
+ {
+  "n": 21,
+  "w": 4,
+  "wt": "Problems, tools and getting paid",
+  "t": "LLC or not",
+  "v": [
+   25
+  ],
+  "r": "Form 5472; W-8BEN versus W-9",
+  "do": "write \"no LLC until…\" with an income figure",
+  "f": "you can explain why you won't rent a W-9"
+ },
+ {
+  "n": 22,
+  "w": 4,
+  "wt": "Problems, tools and getting paid",
+  "t": "Secure workspace",
+  "v": [
+   2,
+   29
+  ],
+  "do": "work browser profile, password manager, two-step login; remove free VPN extensions",
+  "f": "every work account has two-step login"
+ },
+ {
+  "n": 23,
+  "w": 4,
+  "wt": "Problems, tools and getting paid",
+  "t": "Compare tools",
+  "v": [
+   33
+  ],
+  "r": "official prices for DAT, Truckstop, 123Loadboard and two dialers",
+  "do": "a comparison table in PKR",
+  "f": "you know your real monthly cost. Don't buy yet."
+ },
+ {
+  "n": 24,
+  "w": 5,
+  "wt": "Finding carriers and speaking to them",
+  "t": "Finding carriers",
+  "v": [
+   7,
+   22,
+   23
+  ],
+  "do": "list 25 box truck or hotshot carriers, MC 4–12 months old",
+  "f": "every row has a phone, a state and local time"
+ },
+ {
+  "n": 25,
+  "w": 5,
+  "wt": "Finding carriers and speaking to them",
+  "t": "Openers and scripts",
+  "v": [
+   8,
+   13
+  ],
+  "do": "write your honest version, removing every claim you can't prove",
+  "f": "it takes under 45 seconds"
+ },
+ {
+  "n": 26,
+  "w": 5,
+  "wt": "Finding carriers and speaking to them",
+  "t": "Real conversations",
+  "v": [
+   19,
+   14
+  ],
+  "do": "note each question the caller asks and each untrue claim",
+  "f": "you have 12 good questions"
+ },
+ {
+  "n": 27,
+  "w": 5,
+  "wt": "Finding carriers and speaking to them",
+  "t": "Long call study",
+  "v": [
+   20,
+   26
+  ],
+  "do": "listen to the call with Paul in lesson 20 and write down each part: question, problem, answer, price, next step",
+  "f": "you can retell it from memory"
+ },
+ {
+  "n": 28,
+  "w": 5,
+  "wt": "Finding carriers and speaking to them",
+  "t": "Learn from students",
+  "v": [
+   30,
+   24
+  ],
+  "do": "list each student's time to first client and what they changed",
+  "f": "you've set your own realistic target"
+ },
+ {
+  "n": 29,
+  "w": 5,
+  "wt": "Finding carriers and speaking to them",
+  "t": "Mock calls",
+  "v": [],
+  "do": "15 mock calls with friends playing rude, busy and interested owners",
+  "f": "you stay calm through all 15"
+ },
+ {
+  "n": 30,
+  "w": 5,
+  "wt": "Finding carriers and speaking to them",
+  "t": "Decide",
+  "v": [],
+  "do": "retake all ten module tests. Attend questions]]",
+  "f": "you've written go, get a job first, or stop"
+ }
+]

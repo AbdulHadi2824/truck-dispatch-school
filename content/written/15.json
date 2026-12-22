@@ -1,0 +1,218 @@
+{
+ "read": "5 min read",
+ "intro": "A load board is a website where brokers post freight that needs a truck. This lesson shows you how to search it, how to read a result, and how to tell a good load from a bad one.",
+ "words": [
+  "Deadhead (DH)",
+  "Rate con",
+  "LTL / partial, FTL",
+  "Factoring"
+ ],
+ "marks": [
+  [
+   "0:40",
+   "The board",
+   40,
+   "One board can show loads from several websites at once: DAT, Truckstop, Sylectus and Doft. The video prefers paid boards because they are more reliable.",
+   "care",
+   "DAT does not allow shared logins or tools that copy its loads. Ask who runs a board like this, and whether DAT and Truckstop have approved it."
+  ],
+  [
+   "1:14",
+   "Search boxes",
+   74,
+   "You fill in where the truck is, how far it can drive empty, the truck type, length, weight and pickup dates.",
+   "ok",
+   "A clear walkthrough. Practise until you can fill in the search without thinking."
+  ],
+  [
+   "6:42",
+   "Reading results",
+   402,
+   "Each result shows empty miles, truck type, length, weight, broker, loaded miles, pay and how long ago it was posted.",
+   "ok",
+   "Colours and columns differ between boards. Learn the questions, not the colours."
+  ],
+  [
+   "8:14",
+   "Full or partial",
+   494,
+   "A full load takes the whole truck. Several partial loads can share it if the length and weight fit.",
+   "care",
+   "Some contracts say nothing else may ride with the load. Read each one before you add a second load."
+  ],
+  [
+   "10:13",
+   "Credit score",
+   613,
+   "Work with brokers who score 80 or more. Below that, scams are common.",
+   "care",
+   "A good score doesn’t prove who is emailing you. Phone the number on the broker’s own website too."
+  ],
+  [
+   "14:01",
+   "Rates",
+   841,
+   "$500 for 55 miles is very good. $1.41 a mile over 667 miles is okay for a long trip.",
+   "care",
+   "$1.41 a mile can lose money. Ask the truck owner what they need per mile to break even."
+  ],
+  [
+   "14:54",
+   "Speed",
+   894,
+   "A load posted 37 seconds ago can be gone when you refresh.",
+   "ok",
+   "So have your questions and truck details ready before you search."
+  ]
+ ],
+ "blocks": [
+  [
+   "h",
+   "Start with the truck, not the load"
+  ],
+  [
+   "p",
+   "Before you search, know four things about your carrier’s truck: where it is empty, what type it is, how long it is, and how much weight it can carry. Every search box asks for one of these."
+  ],
+  [
+   "t",
+   [
+    "Search box",
+    "What to enter",
+    "Example"
+   ],
+   [
+    [
+     "Origin",
+     "Where the truck is empty. Add the state, because many towns share a name.",
+     "Atlanta, GA"
+    ],
+    [
+     "DH-O",
+     "How many miles it may drive empty to reach the pickup. 50 to 100 is usual.",
+     "80"
+    ],
+    [
+     "Destination",
+     "Leave it blank, unless the driver wants to go home.",
+     "Blank"
+    ],
+    [
+     "Equipment",
+     "The truck type. SB means straight box truck.",
+     "SB"
+    ],
+    [
+     "Length and weight",
+     "What the truck can carry, not what you hope for.",
+     "26 ft, 10,000 lb"
+    ],
+    [
+     "Full or partial",
+     "Whether the load fills the truck or shares it.",
+     "Both"
+    ]
+   ]
+  ],
+  [
+   "h",
+   "Read one result from left to right"
+  ],
+  [
+   "p",
+   "A result is one line of short codes. Pick any box below to see what it means."
+  ],
+  [
+   "post"
+  ],
+  [
+   "h",
+   "Work out the real rate per mile"
+  ],
+  [
+   "p",
+   "The board divides the pay by the loaded miles only. But the truck also burns fuel driving empty to the pickup, and nobody pays for that. So add the empty miles first."
+  ],
+  [
+   "x",
+   "$1,100 for 328 miles, with 90 empty miles",
+   "The board shows $1,100 ÷ 328 = $3.35 a mile. The truck really drives 328 + 90 = 418 miles, so the real rate is $1,100 ÷ 418 = $2.63 a mile."
+  ],
+  [
+   "p",
+   "Compare the real rate with the owner’s break-even: the amount per mile that covers fuel, insurance and wages. Only the owner can tell you that number, so ask for it on day one."
+  ],
+  [
+   "h",
+   "Check the way out before you say yes"
+  ],
+  [
+   "p",
+   "A good rate into a town with no freight leaves the truck stuck. Search again, this time using the delivery city as the origin. If you see only a few poor loads, the trip has to pay enough to drive out empty."
+  ],
+  [
+   "h",
+   "When partial loads can share a truck"
+  ],
+  [
+   "p",
+   "If two or three partial loads go the same way, they can ride together. Add up their lengths and weights first. Loads of 5, 8 and 6 feet use 19 feet of a 26 foot truck."
+  ],
+  [
+   "c",
+   "Read the contract first",
+   "If a rate con says “exclusive use” or “no co-loading”, adding another load breaks the contract, even when there is space."
+  ],
+  [
+   "h",
+   "Before you pick up the phone"
+  ],
+  [
+   "o",
+   [
+    "The truck fits: type, length and weight.",
+    "The real rate per mile is above the owner’s break-even.",
+    "There are loads out of the delivery city.",
+    "The broker scores 80 or more and factoring companies accept them.",
+    "You have a pen, your questions, and the carrier’s MC number ready."
+   ]
+  ]
+ ],
+ "quiz": [
+  [
+   "A load pays $1,100 for 328 miles, with 90 empty miles. What is the real rate?",
+   [
+    "$3.35 a mile",
+    "$2.63 a mile",
+    "$12.22 a mile"
+   ],
+   1,
+   "$1,100 ÷ (328 + 90) = $2.63."
+  ],
+  [
+   "Two partial loads fit your truck. What do you do next?",
+   [
+    "Book both quickly",
+    "Ask only the driver",
+    "Read both contracts for sharing rules"
+   ],
+   2,
+   "If a contract says “exclusive use”, sharing the truck breaks it."
+  ],
+  [
+   "A broker scores 95. Is that enough?",
+   [
+    "No, check who you’re talking to",
+    "Yes, 95 is excellent",
+    "Only for big brokers"
+   ],
+   0,
+   "Scammers pretend to be well-rated brokers. Phone the number on the official website."
+  ]
+ ],
+ "next": [
+  "Now try it on four sample loads.",
+  "Practise picking a load",
+  "pick-a-load"
+ ]
+}

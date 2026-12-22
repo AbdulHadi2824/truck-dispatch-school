@@ -1,0 +1,186 @@
+{
+ "read": "5 min read",
+ "intro": "Some “brokers” are thieves using a real company’s name. This lesson gives you five checks that catch most of them. Together they take about five minutes.",
+ "words": [
+  "MC / USDOT",
+  "Rate con",
+  "Factoring",
+  "Double brokering"
+ ],
+ "marks": [
+  [
+   "1:23",
+   "MC number",
+   83,
+   "Get the broker’s MC number from the posting, or search for the company.",
+   "ok",
+   "Look it up on the government’s FMCSA site. It should show active broker authority and a $75,000 bond."
+  ],
+  [
+   "2:10",
+   "Email address",
+   130,
+   "Real companies email from their own domain. If the address ends in gmail.com, it is probably a scam.",
+   "ok",
+   "Also look for small changes. A scammer can buy a domain with one extra word or letter."
+  ],
+  [
+   "2:50",
+   "The free trial trick",
+   170,
+   "Use a temporary email and phone number to join a credit-check site, and repeat when the trial ends.",
+   "stop",
+   "This is signing up with false details, again and again. Strangers can also read those temporary inboxes. Ask your carrier’s factoring company for access."
+  ],
+  [
+   "7:04",
+   "Credit rating",
+   424,
+   "Green, or A to C, is fine. Yellow means take care. Red means never. Look at the average days to pay as well.",
+   "ok",
+   "A rating tells you whether a company pays. It doesn’t tell you who is emailing you."
+  ],
+  [
+   "11:33",
+   "Big names",
+   693,
+   "The biggest brokers are safe enough to book with your eyes closed.",
+   "stop",
+   "Never. Big names are the ones scammers copy most. Run all five checks every time."
+  ],
+  [
+   "15:08",
+   "The contract",
+   908,
+   "Check every line of the rate con. If they say “sign now, we’ll fix it later”, ask for a corrected one.",
+   "ok",
+   "Good rule. What is written is what gets paid."
+  ]
+ ],
+ "blocks": [
+  [
+   "h",
+   "How the scam works"
+  ],
+  [
+   "p",
+   "A thief copies the name and MC number of a real broker, then posts a load that pays far too well. You send your carrier’s documents and the truck collects the freight. The thief takes the money, or the goods, and disappears. Your carrier has done the work for nothing and may be blamed for the missing freight."
+  ],
+  [
+   "h",
+   "The five checks"
+  ],
+  [
+   "o",
+   [
+    "MC number: look it up on FMCSA. It must be active and allowed to act as a broker.",
+    "Email: compare the part after the @ with the broker’s real website, letter by letter.",
+    "Phone: call the number on that website yourself, and ask them to confirm this load.",
+    "Credit: look for a score of 80 or more and a sensible number of days to pay.",
+    "Rate: compare it with similar loads. Far above the rest is a warning, not good luck."
+   ]
+  ],
+  [
+   "c",
+   "The phone call matters most",
+   "A thief can copy a name, an MC number and a credit score. They can’t answer the phone at the real company. Never use the number in the email."
+  ],
+  [
+   "h",
+   "Spot a false email address"
+  ],
+  [
+   "t",
+   [
+    "Address",
+    "Real website",
+    "Verdict"
+   ],
+   [
+    [
+     "dana@pineridgelogistics.example",
+     "pineridgelogistics.example",
+     "Matches"
+    ],
+    [
+     "mark@northline-loads.example",
+     "northlinefreight.example",
+     "Different domain. Stop."
+    ],
+    [
+     "northlinefreight@gmail.com",
+     "northlinefreight.example",
+     "Free email. Stop."
+    ]
+   ]
+  ],
+  [
+   "h",
+   "Read the rate con before anyone signs"
+  ],
+  [
+   "p",
+   "The rate con is the contract for one load. Put it beside the notes from your call and compare:"
+  ],
+  [
+   "l",
+   [
+    "Your carrier’s exact name and MC number",
+    "Pickup and delivery places, dates and times",
+    "The number of stops",
+    "Weight, length and truck type",
+    "The rate, to the dollar",
+    "Extra pay for waiting, if you agreed it"
+   ]
+  ],
+  [
+   "p",
+   "If anything is different, ask for a corrected copy. Don’t accept a promise to fix it later."
+  ],
+  [
+   "h",
+   "Get broker ratings the honest way"
+  ],
+  [
+   "p",
+   "You don’t need false accounts. Most factoring companies give their customers free broker checks, so ask your carrier for access. DAT and Truckstop show credit scores beside each load. FMCSA’s records are free for everyone."
+  ]
+ ],
+ "quiz": [
+  [
+   "The MC number is active and the score is 94. What is still missing?",
+   [
+    "Nothing, book it",
+    "A call to the number on their website",
+    "A faster reply"
+   ],
+   1,
+   "Both could belong to a real company whose name was copied."
+  ],
+  [
+   "The rate con says $1,010, but you agreed $1,100. What now?",
+   [
+    "Sign and mention it later",
+    "Ask for a corrected copy",
+    "Refuse all their loads"
+   ],
+   1,
+   "What is written is what gets paid."
+  ],
+  [
+   "A load pays double what similar loads pay. What does it mean?",
+   [
+    "You were quick",
+    "The broker is generous",
+    "It could be bait"
+   ],
+   2,
+   "Slow down and run all five checks."
+  ]
+ ],
+ "next": [
+  "Now check two broker emails yourself.",
+  "Practise checking a broker",
+  "check-a-broker"
+ ]
+}
