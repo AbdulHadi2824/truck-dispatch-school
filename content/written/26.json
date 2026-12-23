@@ -1,0 +1,184 @@
+{
+ "read": "3 min read",
+ "intro": "These calls are strong in the middle: good questions about the truck and a clear plan. They’re weak at the start, where some of the words aren’t true. Learn the first part and leave out the second.",
+ "words": [
+  "Backhaul",
+  "Deadhead (DH)",
+  "COI",
+  "Double brokering"
+ ],
+ "marks": [
+  [
+   "2:33",
+   "“I have loads in your state”",
+   153,
+   "Open by saying that loads are ready for them.",
+   "care",
+   "A specific opening is good, but only if you’ve searched. With one owner in this video, there was no load yet."
+  ],
+  [
+   "3:42",
+   "“I’m not a dispatcher”",
+   222,
+   "The caller says this, then asks for a dispatcher’s commission.",
+   "stop",
+   "It’s false, and the owner finds out one minute later."
+  ],
+  [
+   "7:02",
+   "The Alabama call",
+   422,
+   "Asks about length, weight and equipment, then plans a triangle route.",
+   "ok",
+   "This is the part to copy."
+  ],
+  [
+   "15:09",
+   "“Directly from shippers”",
+   909,
+   "Claims loads directly from shippers, and at least 15% more pay.",
+   "stop",
+   "Arranging loads for shippers for a fee is a broker’s job, and it needs a licence. Nobody can promise 15%."
+  ],
+  [
+   "26:12",
+   "Changing insurance",
+   1572,
+   "Keep the old insurance until the new one is confirmed.",
+   "ok",
+   "Very important, and easy to get wrong."
+  ]
+ ],
+ "blocks": [
+  [
+   "p",
+   "Most of the explanation in this video has no captions, so these notes cover the calls."
+  ],
+  [
+   "h",
+   "The part to copy: plan while you talk"
+  ],
+  [
+   "p",
+   "The owner in Alabama has a 16 ft flatbed and a three-month-old MC. The caller asks three things: how long, how heavy, and what equipment. Then they suggest a triangle: Alabama to Texas, Texas to Missouri or Kentucky, and back to Alabama."
+  ],
+  [
+   "p",
+   "The owner can now picture next week. That’s much stronger than “we get you good loads”."
+  ],
+  [
+   "h",
+   "Search first, then call"
+  ],
+  [
+   "o",
+   [
+    "Choose ten owners who have the same truck in the same area.",
+    "Spend ten minutes looking at real loads for that truck.",
+    "Write down two examples, with the price and the miles.",
+    "Call all ten while the examples are fresh."
+   ]
+  ],
+  [
+   "x",
+   "An opening that’s specific and true",
+   "“Hi, is this the owner of Hollis Hauling? I’m Sara, an independent dispatcher, and this is a sales call. I looked at flatbed loads out of Huntsville this morning. There was one to Dallas for $1,500. Can I send you two like that?” If the load is gone tomorrow, you still told the truth."
+  ],
+  [
+   "h",
+   "Stay on the right side of the line"
+  ],
+  [
+   "t",
+   [
+    "A dispatcher",
+    "A broker",
+    "So you say"
+   ],
+   [
+    [
+     "Works for the carrier",
+     "Works between the shipper and carrier",
+     "“I work for you”"
+    ],
+    [
+     "Is paid by the carrier",
+     "Is paid by the shipper",
+     "“You pay me after each load”"
+    ],
+    [
+     "Needs a written agreement",
+     "Needs a government licence and a $75,000 bond",
+     "“I find loads from licensed brokers”"
+    ]
+   ]
+  ],
+  [
+   "h",
+   "Help with insurance, safely"
+  ],
+  [
+   "p",
+   "If the owner wants to change insurance, the order matters:"
+  ],
+  [
+   "o",
+   [
+    "Keep the old policy running.",
+    "Start the new one.",
+    "Wait until the new one shows on the government’s record.",
+    "Only then cancel the old one."
+   ]
+  ],
+  [
+   "c",
+   "One day without cover is serious",
+   "If there’s a gap, the government can suspend the carrier’s authority, and brokers will refuse the truck. You can explain the order, but the prices and the policy must come from a licensed agent."
+  ],
+  [
+   "h",
+   "Don’t pay for lists of numbers"
+  ],
+  [
+   "p",
+   "The caller uses a file of about 43,000 companies. The same information is public and free from FMCSA. If someone offers to sell you a list, ask where it came from, then make your own."
+  ]
+ ],
+ "quiz": [
+  [
+   "You want to say “I have a load for you”. What must you do first?",
+   [
+    "Nothing",
+    "Search and find a real one",
+    "Ask for their documents"
+   ],
+   1,
+   "If it isn’t true when you say it, don’t say it."
+  ],
+  [
+   "Why can’t you offer loads directly from shippers?",
+   [
+    "They pay badly",
+    "Shippers don’t exist",
+    "That’s a broker’s work and needs a licence"
+   ],
+   2,
+   "A dispatcher works for the carrier and books through brokers."
+  ],
+  [
+   "When do you cancel the old insurance?",
+   [
+    "After the new one is confirmed",
+    "Before you look for a new one",
+    "On the same day you apply"
+   ],
+   0,
+   "A gap can stop the carrier from working."
+  ]
+ ],
+ "next": [
+  "Try a specific opening of your own.",
+  "Practise a call",
+  "practise-a-call"
+ ]
+}

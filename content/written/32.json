@@ -1,0 +1,169 @@
+{
+ "read": "3 min read",
+ "intro": "This video explains how truck owners work under another company’s authority. It isn’t work for beginners. But you should understand it, because owners will ask you about it.",
+ "words": [
+  "MC / USDOT",
+  "ELD / HOS",
+  "COI",
+  "Rate con"
+ ],
+ "marks": [
+  [
+   "0:24",
+   "Renting an MC",
+   24,
+   "A company with an older MC lets other trucks work under it for a commission.",
+   "stop",
+   "Since March 2026, the US regulator FMCSA has said clearly that MC and DOT numbers can’t be sold, rented or leased. The legal way is different."
+  ],
+  [
+   "1:18",
+   "The cost",
+   78,
+   "The truck owner pays 13 to 22%.",
+   "care",
+   "Use this only as a guide. Every deduction must be written in the lease."
+  ],
+  [
+   "3:03",
+   "A written agreement",
+   183,
+   "The agreement is everything. Check all the documents, because fakes are common.",
+   "ok",
+   "True, and in a legal lease it’s required."
+  ],
+  [
+   "6:11",
+   "Dishonest companies",
+   371,
+   "Some change the driving hours record, or edit the contract so the truck owner sees a lower price.",
+   "ok",
+   "A valuable warning. Always give your driver the original contract."
+  ],
+  [
+   "12:14",
+   "Not for beginners",
+   734,
+   "New people should stay away from this.",
+   "ok",
+   "We agree completely."
+  ]
+ ],
+ "blocks": [
+  [
+   "h",
+   "Why owners ask about it"
+  ],
+  [
+   "p",
+   "A company with a new MC often has trouble finding work, because many brokers want one that’s at least three to six months old. Some people own a truck and have no MC at all. Working under an established company looks like a quick answer."
+  ],
+  [
+   "h",
+   "The legal way: lease the truck, not the number"
+  ],
+  [
+   "t",
+   [
+    "Question",
+    "Renting a number (not allowed)",
+    "Leasing a truck (allowed)"
+   ],
+   [
+    [
+     "What is rented?",
+     "The MC number",
+     "The truck, with its driver"
+    ],
+    [
+     "Who controls the truck?",
+     "The truck owner",
+     "The company with the authority"
+    ],
+    [
+     "Whose name is on the door?",
+     "Often the owner’s",
+     "The company’s name and DOT number"
+    ],
+    [
+     "Who is responsible for safety and insurance?",
+     "Nobody clearly",
+     "The company"
+    ],
+    [
+     "What is in writing?",
+     "Often nothing",
+     "Pay, deductions and deposits"
+    ]
+   ]
+  ],
+  [
+   "p",
+   "The federal rules for leasing are called 49 CFR Part 376. You don’t need to study them. You only need to know that they exist, and that a proper company follows them."
+  ],
+  [
+   "x",
+   "See where the money goes",
+   "A load pays $2,000. The company keeps 15%, which is $300, so the owner gets $1,700 before fuel. If the owner is shown a contract for $1,700, they think they’re getting $1,445. The company has quietly taken another $255. That’s why the owner should always see the original."
+  ],
+  [
+   "p",
+   "An owner who’s paid by percentage has a right to see the original freight bill or contract."
+  ],
+  [
+   "h",
+   "If an owner without an MC calls you"
+  ],
+  [
+   "o",
+   [
+    "Be honest: “I can’t rent you an MC. That isn’t allowed.”",
+    "Suggest that they contact established carriers that take on owner-operators.",
+    "Tell them to read the whole lease, and to ask about every deduction.",
+    "Offer to stay in touch for when they have their own authority."
+   ]
+  ],
+  [
+   "c",
+   "What a beginner should never do",
+   "Don’t collect insurance deposits. Don’t hold a driver’s pay. Don’t find MC numbers for people. If something goes wrong, you’d be in the middle of it."
+  ]
+ ],
+ "quiz": [
+  [
+   "Can a carrier rent out its MC number?",
+   [
+    "Yes, for 15%",
+    "Yes, with a contract",
+    "No"
+   ],
+   2,
+   "FMCSA said in March 2026 that these numbers can’t be sold, rented or leased."
+  ],
+  [
+   "What does a legal lease cover?",
+   [
+    "The truck and driver",
+    "Only the MC number",
+    "Only the insurance"
+   ],
+   0,
+   "The company takes control of the truck and is responsible for it."
+  ],
+  [
+   "Why should the driver see the original contract?",
+   [
+    "It’s shorter",
+    "So nobody can hide the real price",
+    "It has a map"
+   ],
+   1,
+   "An edited copy is an easy way to cheat a truck owner."
+  ]
+ ],
+ "next": [
+  "Practise reading an original contract.",
+  "Practise checking a contract",
+  "check-a-contract"
+ ]
+}

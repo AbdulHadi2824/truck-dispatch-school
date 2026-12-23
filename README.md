@@ -2,7 +2,7 @@
 
 An interactive course that takes a beginner from zero to a first carrier call: 30 study days, 34 written lessons with videos, practice drills and a call log. It is built from a private Obsidian vault of notes on a public YouTube playlist, checked against US rules.
 
-**Status: first version.** Every page works. Written lessons 9, 15 and 18 are finished; the other 31 have their video and summary for now.
+**Status: first version, content complete.** Every page works, and all 34 lessons have a video, a written lesson and a quiz.
 
 ## Run it
 Needs Node 22 or later.

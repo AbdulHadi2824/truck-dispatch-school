@@ -33,10 +33,10 @@ tests/
 | `/plan`, `/practice`, `/practice/pick-a-load` | Plan, practice home, one drill |
 | `/warnings`, `/tools`, `/calls` | Warnings, tools, call log |
 
-## Add a written lesson
-1. Copy `content/written/15.json` to the new lesson's number.
+## Add or change a written lesson
+1. Edit `content/written/N.json`, or copy an existing file to a new number.
 2. Fill in `intro`, `words` (must exist in `words.json`), `marks`, `blocks`, `quiz` and `next`.
-3. Add it to `WRITTEN` in `src/lib/content.js`, then run `npm test`.
+3. Run `npm test`. Files in that folder are picked up by themselves; the test checks terms, timestamps, tables and quiz length.
 
 Blocks are `[type, ...]`: `h` heading, `p` paragraph, `l` list, `o` numbered steps, `t` table, `x` example, `c` caution, `post` the interactive load posting.
 

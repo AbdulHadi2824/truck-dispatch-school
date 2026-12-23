@@ -49,7 +49,7 @@ Rules:
 - Label video claims as claims, and put the check beside them.
 
 ## Written lessons
-Lessons 9, 15 and 18 are finished and set the pattern for the rest:
+All 34 lessons follow one pattern, first set by lessons 9, 15 and 18:
 1. Two or three sentences on what this is and why it matters.
 2. Sections whose headings say the point, with short paragraphs.
 3. A table where things are compared, numbered steps where order matters.

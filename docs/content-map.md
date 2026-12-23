@@ -14,7 +14,8 @@ The vault is the source of truth and is never committed here. This repository si
 
 ## What is real in the design today
 - **Read from the vault:** days, modules, risks, tools, terms, and lesson titles, lengths and links.
-- **Written from the notes:** full lessons 9, 15 and 18. The other 31 show their own title, summary and video, and say the written lesson goes there.
+- **Written from the notes:** all 34 lessons. Lessons 16, 20 and 26 rest on partial captions and say so.
+- **Invented for the lessons:** example companies, people and sums. Rates and costs taken from a video are marked as such.
 - **Invented for practice:** loads, brokers, the rate con, the call with Ray, and logbook rows.
 
 ## Rules when importing

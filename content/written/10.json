@@ -1,0 +1,189 @@
+{
+ "read": "3 min read",
+ "intro": "In this video a real load is booked from start to finish. This lesson shows you how to read the contract that arrives, and how to work out what the load really pays.",
+ "words": [
+  "Rate con",
+  "Deadhead (DH)",
+  "RPM",
+  "FCFS"
+ ],
+ "marks": [
+  [
+   "0:22",
+   "Empty miles",
+   22,
+   "The truck is empty in Wildomar, California. It’s posted with a limit of 150 empty miles.",
+   "ok",
+   "Good habit. Agree the limit with your driver first."
+  ],
+  [
+   "1:26",
+   "One board, many sources",
+   86,
+   "An all-in-one board shows loads from DAT, Truckstop, Sylectus and Doft together.",
+   "care",
+   "Ask who runs a board like this. Many depend on shared or resold logins, which can stop without warning."
+  ],
+  [
+   "2:06",
+   "Opening hours",
+   126,
+   "Always ask for the pickup hours. Missing them causes problems.",
+   "ok",
+   "Yes. Ask for the delivery hours too."
+  ],
+  [
+   "2:15",
+   "Reading the contract",
+   135,
+   "Go through the load number, miles, weight, dates and times one by one.",
+   "ok",
+   "Pause here and write down each field yourself."
+  ],
+  [
+   "6:07",
+   "Your share",
+   367,
+   "6% of $1,100 is $66, earned “in ten minutes”.",
+   "care",
+   "The sum is right. The ten minutes don’t include finding the client, following the truck or waiting to be paid."
+  ]
+ ],
+ "blocks": [
+  [
+   "h",
+   "The load in the video"
+  ],
+  [
+   "t",
+   [
+    "Field",
+    "What it says",
+    "What it means"
+   ],
+   [
+    [
+     "From and to",
+     "Chatsworth to San Jose, California",
+     "328 miles with the goods on board"
+    ],
+    [
+     "Weight",
+     "47,800 lb on a flatbed",
+     "Close to the legal limit"
+    ],
+    [
+     "PU",
+     "Pickup",
+     "Where and when to collect"
+    ],
+    [
+     "SO",
+     "Stop",
+     "Where and when to deliver"
+    ],
+    [
+     "Time",
+     "14:30",
+     "2:30 pm. Contracts use the 24-hour clock"
+    ],
+    [
+     "Driver load: N",
+     "No",
+     "The driver doesn’t have to load the goods"
+    ],
+    [
+     "Rate",
+     "$1,100",
+     "The total for the whole load"
+    ]
+   ]
+  ],
+  [
+   "p",
+   "A five-digit number beside a city is its ZIP code. Paste it into Google Maps to see exactly where the truck has to go."
+  ],
+  [
+   "h",
+   "What does it really pay?"
+  ],
+  [
+   "p",
+   "The easy sum is $1,100 ÷ 328 miles = $3.35 a mile. But the truck wasn’t in Chatsworth. It had to drive there empty, and nobody pays for those miles."
+  ],
+  [
+   "x",
+   "Add the empty miles",
+   "Say the truck drives 100 empty miles to the pickup. That makes 428 miles in total. $1,100 ÷ 428 = $2.57 a mile. It’s still a good load, but it isn’t a $3.35 load."
+  ],
+  [
+   "p",
+   "Always tell the driver the second number. It’s the one that pays for fuel."
+  ],
+  [
+   "h",
+   "Is the truck too heavy?"
+  ],
+  [
+   "p",
+   "In most of the US, a truck, its trailer and the goods can weigh 80,000 lb together. With 47,800 lb of goods, the empty truck and trailer must weigh 32,200 lb or less. Some do and some don’t. Ask the driver for the empty weight before you accept a heavy load."
+  ],
+  [
+   "c",
+   "An overweight truck can be stopped",
+   "The driver may be fined and may not be allowed to continue. Ten seconds on the phone can prevent it."
+  ],
+  [
+   "h",
+   "Before you say yes"
+  ],
+  [
+   "o",
+   [
+    "Ask the driver whether they want the load.",
+    "Confirm the pickup and delivery hours.",
+    "Work out the rate with empty miles included.",
+    "Check the weight, length and equipment.",
+    "Check the broker. Lesson 18 has the five checks.",
+    "Read the contract against your call notes, line by line."
+   ]
+  ]
+ ],
+ "quiz": [
+  [
+   "A load pays $1,100 for 328 miles, plus 100 empty miles. What is the real rate?",
+   [
+    "$3.35 a mile",
+    "$2.57 a mile",
+    "$11.00 a mile"
+   ],
+   1,
+   "$1,100 ÷ 428 total miles = $2.57."
+  ],
+  [
+   "The contract says pickup at 14:30. When is that?",
+   [
+    "4:30 pm",
+    "12:30 pm",
+    "2:30 pm"
+   ],
+   2,
+   "Take 12 away from any hour after 12."
+  ],
+  [
+   "The load weighs 47,800 lb. What do you ask the driver?",
+   [
+    "How much does your empty truck weigh?",
+    "How old is your truck?",
+    "What colour is the trailer?"
+   ],
+   0,
+   "Truck, trailer and goods together usually can’t pass 80,000 lb."
+  ]
+ ],
+ "next": [
+  "Compare a contract with your notes and find what changed.",
+  "Practise checking a contract",
+  "check-a-contract"
+ ]
+}

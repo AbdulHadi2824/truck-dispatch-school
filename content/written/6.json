@@ -1,0 +1,177 @@
+{
+ "read": "3 min read",
+ "intro": "The load is delivered, but nobody has been paid yet. This lesson follows the papers from the contract to the carrier’s money, and then to your own fee.",
+ "words": [
+  "Rate con",
+  "BOL / POD",
+  "NOA",
+  "Factoring"
+ ],
+ "marks": [
+  [
+   "0:14",
+   "The first question",
+   14,
+   "Does the carrier use a factoring company or a voided check?",
+   "ok",
+   "Start here. The answer decides who gets the invoice."
+  ],
+  [
+   "0:59",
+   "Check the contract",
+   59,
+   "Compare names, truck, weight, times and price with what you agreed on the phone.",
+   "ok",
+   "Yes, before anyone signs."
+  ],
+  [
+   "3:17",
+   "At the pickup",
+   197,
+   "The driver must check that everything on the paper is really on the truck before signing.",
+   "ok",
+   "Important. The driver’s signature means “I received all of this”."
+  ],
+  [
+   "5:07",
+   "The invoice",
+   307,
+   "Use a free invoice website and type in the carrier’s bank details.",
+   "care",
+   "Don’t put bank details into an unknown website. Use a template on your own computer."
+  ],
+  [
+   "9:53",
+   "Sending it",
+   593,
+   "You email the invoice and the delivery paper to the broker.",
+   "care",
+   "It’s safer if you prepare it and the carrier sends it. The reason is below."
+  ],
+  [
+   "10:25",
+   "Your share",
+   625,
+   "6% of $4,600 is $276.",
+   "ok",
+   "Correct. It’s a separate bill, from you to the carrier."
+  ]
+ ],
+ "blocks": [
+  [
+   "h",
+   "One paper, two names"
+  ],
+  [
+   "p",
+   "When the goods are loaded, the shipper gives the driver a list called a bill of lading, or BOL. At the delivery, the receiver checks the goods and signs the same paper. Now it’s called proof of delivery, or POD. Without a signed POD, the broker doesn’t have to pay."
+  ],
+  [
+   "p",
+   "Ask the driver for a clear photo before they leave the delivery. Check that you can read the signature, the date and any notes about damage."
+  ],
+  [
+   "h",
+   "Who sends the invoice?"
+  ],
+  [
+   "t",
+   [
+    "The carrier has",
+    "Who sends what",
+    "Who pays the carrier"
+   ],
+   [
+    [
+     "A factoring company",
+     "The carrier sends the contract and POD to them",
+     "The factoring company, in a day or two"
+    ],
+    [
+     "No factoring company",
+     "The carrier sends an invoice and the POD to the broker",
+     "The broker, after about 30 days"
+    ]
+   ]
+  ],
+  [
+   "h",
+   "Stay out of the money between them"
+  ],
+  [
+   "p",
+   "US guidance from 2023 lists signs that a dispatcher is really working as a broker without a licence. Handling the payment between the broker and the carrier is one of them. So:"
+  ],
+  [
+   "l",
+   [
+    "You may prepare a draft invoice for the carrier.",
+    "The carrier checks it and sends it from their own email.",
+    "The money goes to the carrier or their factoring company, never to you.",
+    "You send the carrier your own bill for your fee."
+   ]
+  ],
+  [
+   "h",
+   "What goes on the invoice"
+  ],
+  [
+   "o",
+   [
+    "The load number, exactly as it appears on the contract",
+    "The pickup and delivery dates",
+    "From: the carrier. To: the broker",
+    "Where the goods came from and where they went",
+    "The agreed price, plus any extras in the contract",
+    "How to pay the carrier"
+   ]
+  ],
+  [
+   "x",
+   "Two bills, not one",
+   "The load pays $4,600. The carrier’s invoice to the broker says $4,600. Your bill to the carrier says $4,600 × 6% = $276. The broker never sees your bill, and the $4,600 never goes through your account."
+  ],
+  [
+   "c",
+   "“Our bank details have changed”",
+   "This is a classic trick. If you get an email like this, phone the company on a number you already have. Never change payment details because of an email."
+  ]
+ ],
+ "quiz": [
+  [
+   "What does a POD prove?",
+   [
+    "The price was agreed",
+    "The goods were received",
+    "The truck is insured"
+   ],
+   1,
+   "The receiver signs it when the goods arrive."
+  ],
+  [
+   "The carrier has a factoring company. Where does the invoice go?",
+   [
+    "To you",
+    "To the shipper",
+    "To the factoring company"
+   ],
+   2,
+   "They pay the carrier now and collect from the broker later."
+  ],
+  [
+   "How do you get your 6%?",
+   [
+    "You send the carrier a separate bill",
+    "You take it from the broker’s payment",
+    "The shipper pays it"
+   ],
+   0,
+   "You work for the carrier, so the carrier pays you."
+  ]
+ ],
+ "next": [
+  "Check a contract before it becomes an invoice.",
+  "Practise checking a contract",
+  "check-a-contract"
+ ]
+}

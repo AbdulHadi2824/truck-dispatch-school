@@ -1,0 +1,166 @@
+{
+ "read": "3 min read",
+ "intro": "An LLC is a small US company. The video is right that you don’t need one to begin. But some of its shortcuts are dangerous, so here are honest ones.",
+ "words": [
+  "MC / USDOT",
+  "COI"
+ ],
+ "marks": [
+  [
+   "0:39",
+   "A useful extra",
+   39,
+   "A company gives you a business name and business banking, but it costs more than most beginners have.",
+   "ok",
+   "Fair. Think about it when you have regular income."
+  ],
+  [
+   "2:31",
+   "A phone from a seller",
+   151,
+   "Buy a US phone service from a seller. It’s often cheaper than your own account.",
+   "care",
+   "The seller controls the number. If they disappear, your clients can’t reach you. Pay for your own."
+  ],
+  [
+   "3:20",
+   "Renting a W-9",
+   200,
+   "Rent the tax form of a company that’s already working, and email it if a client asks for proof.",
+   "stop",
+   "Never do this. It’s a signed US tax form, and it says who is being paid. Sending somebody else’s is a false statement."
+  ],
+  [
+   "3:58",
+   "Register later",
+   238,
+   "Open your own company when you’ve earned enough.",
+   "ok",
+   "Good timing."
+  ]
+ ],
+ "blocks": [
+  [
+   "h",
+   "You can start as yourself"
+  ],
+  [
+   "p",
+   "You’re one person offering a service. You don’t need an American company to do that. Many carriers care about three things: do you find good loads, do you answer the phone, and are you honest?"
+  ],
+  [
+   "h",
+   "What to send when a client asks for proof"
+  ],
+  [
+   "t",
+   [
+    "They ask for",
+    "Don’t send",
+    "Send this"
+   ],
+   [
+    [
+     "Proof of a company",
+     "A rented company’s papers",
+     "A short introduction, and the truth: you’re an independent dispatcher"
+    ],
+    [
+     "A W-9",
+     "Another person’s form",
+     "A W-8BEN, the form for people who aren’t American"
+    ],
+    [
+     "Proof that you’re real",
+     "A made-up US address",
+     "A video call, and your ID if they need it"
+    ],
+    [
+     "Experience",
+     "Invented clients",
+     "A one-week trial with one truck"
+    ]
+   ]
+  ],
+  [
+   "p",
+   "Ask a tax adviser to look at your first W-8BEN."
+  ],
+  [
+   "x",
+   "An honest answer",
+   "“I don’t have a US company. I’m an independent dispatcher based in Pakistan, and I work your hours. We’ll have a written agreement, brokers pay you directly, and you pay me only after a load is finished. If you’re not happy, you can cancel at any time.”"
+  ],
+  [
+   "p",
+   "Some owners will say no. The ones who say yes won’t have an unpleasant surprise later."
+  ],
+  [
+   "h",
+   "When a company makes sense"
+  ],
+  [
+   "p",
+   "Think about it when all of these are true:"
+  ],
+  [
+   "o",
+   [
+    "You’ve had steady clients for at least six months.",
+    "You’re earning enough to pay about PKR 100,000 to 150,000 to open it.",
+    "You can also pay for the forms it needs every year.",
+    "You have a real reason, such as hiring people."
+   ]
+  ],
+  [
+   "c",
+   "The yearly form matters more than the opening",
+   "A foreign-owned US company usually has to file Form 5472 each year. Missing it can cost $25,000. Many sellers of “cheap LLCs” don’t mention this. Ask them who will file it, and what it costs."
+  ],
+  [
+   "h",
+   "Your phone number is your business"
+  ],
+  [
+   "p",
+   "Your clients know you by your number. Buy the service from the company itself, in your own name, and save your contacts somewhere else too. Then nobody can switch off your business with one click."
+  ]
+ ],
+ "quiz": [
+  [
+   "Do you need a US company to start?",
+   [
+    "No",
+    "Yes, always",
+    "Only in winter"
+   ],
+   0,
+   "You can work as an individual with a written agreement."
+  ],
+  [
+   "A carrier asks for your W-9. What do you send?",
+   [
+    "A rented one",
+    "A W-8BEN",
+    "A blank W-9"
+   ],
+   1,
+   "A W-8BEN is the usual form for a person who isn’t American and works outside the US."
+  ],
+  [
+   "What is the danger of a phone from a seller?",
+   [
+    "Poor sound",
+    "Too many calls",
+    "They control your number"
+   ],
+   2,
+   "If they vanish, your clients can’t reach you."
+  ]
+ ],
+ "next": [
+  "Tell a truck owner the truth, and see how it goes.",
+  "Practise a call",
+  "practise-a-call"
+ ]
+}

@@ -1,0 +1,158 @@
+{
+ "read": "3 min read",
+ "intro": "Here you can listen to three real calls to brokers. They’re short, polite and very similar. Learn the order of the questions and you can make the same call.",
+ "words": [
+  "Rate con",
+  "LTL / partial, FTL",
+  "RPM",
+  "MC / USDOT"
+ ],
+ "marks": [
+  [
+   "1:36",
+   "Call 1: already gone",
+   96,
+   "The broker asks for the order number, and the load is already covered. Say thank you and move on.",
+   "ok",
+   "This happens all day. Don’t let it slow you down."
+  ],
+  [
+   "2:30",
+   "Call 2: Texas to Texas",
+   150,
+   "Denton to Pharr: 5,000 lb of car parts, 531 miles, $1,000.",
+   "care",
+   "That’s $1.88 a mile. The caller doesn’t ask for more. You should."
+  ],
+  [
+   "4:10",
+   "Call 3: a small load",
+   250,
+   "A 12 ft machine weighing 6,800 lb pays $2,200. The caller takes the broker’s name and promises to ring back.",
+   "care",
+   "Asking the driver first is right. At 1,666 miles, it pays only $1.32 a mile, so it needs a second load beside it."
+  ]
+ ],
+ "blocks": [
+  [
+   "h",
+   "Before you call"
+  ],
+  [
+   "p",
+   "Have these in front of you: the load number, where your truck is, when it’s empty, its size and the most it can carry, and the lowest price your driver will accept. The broker often asks for the load number first. Some phone systems won’t connect you without it."
+  ],
+  [
+   "p",
+   "Only the phone calls in this video have captions, so our notes cover those. The explanations between the calls are worth hearing for yourself."
+  ],
+  [
+   "h",
+   "Ask in this order"
+  ],
+  [
+   "o",
+   [
+    "“Is the load still available?” If not, thank them and finish.",
+    "“What are the pickup and delivery times?”",
+    "“What’s the weight and length, and what are the goods?”",
+    "“Does it need straps, tarps or anything special?”",
+    "“What does it pay?”",
+    "“Could you do a little better?”",
+    "“Who am I speaking with, and what’s your MC number?”",
+    "“Let me confirm with my driver. I’ll call you back in five minutes.”"
+   ]
+  ],
+  [
+   "p",
+   "The order matters. There’s no reason to discuss money for a load your truck can’t reach or carry."
+  ],
+  [
+   "h",
+   "Ask for more, once"
+  ],
+  [
+   "p",
+   "In these three calls nobody asks for a better price. Most brokers expect you to try. Give a reason, then a number, then stop talking."
+  ],
+  [
+   "x",
+   "A polite counter offer",
+   "The broker offers $1,000 for 531 miles, which is $1.88 a mile. You say: “My truck is 20 miles away and can load today. Could you do $1,200?” If the broker agrees to $1,100, the rate becomes $2.07 a mile. One sentence earned the carrier $100."
+  ],
+  [
+   "p",
+   "Say only what’s true. If the truck is 90 miles away, say 90."
+  ],
+  [
+   "h",
+   "Is $2,200 a good price?"
+  ],
+  [
+   "t",
+   [
+    "Load",
+    "Miles",
+    "Rate per mile"
+   ],
+   [
+    [
+     "Denton to Pharr, $1,000",
+     "531",
+     "$1.88"
+    ],
+    [
+     "Grand Saline to Woodstock, $2,200",
+     "1,666",
+     "$1.32"
+    ]
+   ]
+  ],
+  [
+   "p",
+   "The second load has the bigger number and the worse rate. But it fills only 12 feet of the trailer. This is called a partial load. With another partial beside it, the trip can still pay well."
+  ],
+  [
+   "c",
+   "Never say yes for the driver",
+   "“I’m sure he’ll take it” is how dispatchers lose clients. If the driver refuses, you have to cancel, and the broker will remember. Check first."
+  ]
+ ],
+ "quiz": [
+  [
+   "What do you ask first?",
+   [
+    "The price",
+    "Is it still available?",
+    "The broker’s MC number"
+   ],
+   1,
+   "Many loads are gone when you call, so check this before anything else."
+  ],
+  [
+   "A $1,000 load is 531 miles. What does it pay per mile?",
+   [
+    "$1.88",
+    "$0.53",
+    "$5.31"
+   ],
+   0,
+   "$1,000 ÷ 531 = $1.88, before empty miles."
+  ],
+  [
+   "The price sounds fine. What do you do before saying yes?",
+   [
+    "Send the documents",
+    "Ask for a contract",
+    "Check with the driver"
+   ],
+   2,
+   "The driver decides. You’re booking on their behalf."
+  ]
+ ],
+ "next": [
+  "Read four postings and choose the best one.",
+  "Practise picking a load",
+  "pick-a-load"
+ ]
+}

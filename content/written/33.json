@@ -1,0 +1,146 @@
+{
+ "read": "3 min read",
+ "intro": "This two-minute video is an advert for a cheap load board login. You can skip it. This lesson explains why the price is so low, and what to use in its place.",
+ "words": [
+  "RPM",
+  "MC / USDOT"
+ ],
+ "marks": [
+  [
+   "0:00",
+   "A low price",
+   0,
+   "DAT, the biggest load board, for much less than the usual local price.",
+   "stop",
+   "DAT sells its accounts itself. A cheap login from someone else is almost certainly shared."
+  ],
+  [
+   "0:19",
+   "Extra features",
+   19,
+   "More than a normal DAT: a carrier scraper, one-click emails, dark mode and a calculator.",
+   "stop",
+   "DAT doesn’t make these. They come from a browser extension, and DAT bans extensions that copy its data."
+  ]
+ ],
+ "blocks": [
+  [
+   "h",
+   "Why is it so cheap?"
+  ],
+  [
+   "p",
+   "Usually, one account is sold to many people, and an extension lets them all use it. DAT’s rules say a login can’t be shared, inside or outside a company. If DAT notices, it can close the account. Everyone using it loses access at the same moment."
+  ],
+  [
+   "h",
+   "What could go wrong"
+  ],
+  [
+   "t",
+   [
+    "Risk",
+    "What happens",
+    "How bad"
+   ],
+   [
+    [
+     "The account closes",
+     "You lose the board in the middle of booking",
+     "You may lose the load and the client’s trust"
+    ],
+    [
+     "The seller can watch",
+     "They see your searches and your routes",
+     "They may contact your client"
+    ],
+    [
+     "The extension reads your browser",
+     "Passwords and emails can be copied",
+     "Every account you own is at risk"
+    ],
+    [
+     "No refund",
+     "The seller stops answering",
+     "You pay again somewhere else"
+    ]
+   ]
+  ],
+  [
+   "x",
+   "The real cost of “cheap”",
+   "Say a shared login saves you PKR 8,000 a month. One lost client with four $1,000 loads a week, at 6%, costs you $240 a week. That’s about PKR 67,000. The saving isn’t worth the risk."
+  ],
+  [
+   "h",
+   "What to use instead"
+  ],
+  [
+   "o",
+   [
+    "Learning: DAT Trendlines is free and shows average prices. Several boards have free versions too.",
+    "First client: ask whether the carrier already has a DAT account. They can add you as a user, with your own login.",
+    "Steady work: buy your own plan from DAT. The simplest one starts at about $59 a month."
+   ]
+  ],
+  [
+   "c",
+   "Already installed one?",
+   "Remove the extension. Then change the passwords you typed while it was there, starting with your email. Turn on two-step login."
+  ],
+  [
+   "h",
+   "Ask any seller these questions"
+  ],
+  [
+   "l",
+   [
+    "Is the account in my name, with my email?",
+    "Can I log in on the official website without your extension?",
+    "Will I get a receipt from the company itself?",
+    "What happens if it stops working?"
+   ]
+  ],
+  [
+   "p",
+   "If the first answer is no, don’t buy it."
+  ]
+ ],
+ "quiz": [
+  [
+   "Why is a cheap DAT login risky?",
+   [
+    "It’s slower",
+    "It’s probably shared, and can be closed",
+    "It shows fewer states"
+   ],
+   1,
+   "DAT doesn’t allow shared logins."
+  ],
+  [
+   "What can an unknown extension do?",
+   [
+    "Only change colours",
+    "Make your internet faster",
+    "Read what you type in the browser"
+   ],
+   2,
+   "That includes passwords and your clients’ details."
+  ],
+  [
+   "You have your first client and need DAT. What is a good first step?",
+   [
+    "Ask the carrier to add you as a user",
+    "Buy from a WhatsApp group",
+    "Share a friend’s login"
+   ],
+   0,
+   "You get your own login, and it follows the rules."
+  ]
+ ],
+ "next": [
+  "Practise with sample loads. No account needed.",
+  "Practise picking a load",
+  "pick-a-load"
+ ]
+}

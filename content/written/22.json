@@ -1,0 +1,172 @@
+{
+ "read": "3 min read",
+ "intro": "The old daily list of new trucking companies stopped in May 2026. This lesson shows where it is now, and how to turn it into a good call list.",
+ "words": [
+  "MC / USDOT",
+  "COI",
+  "Factoring"
+ ],
+ "marks": [
+  [
+   "0:31",
+   "Older dates",
+   31,
+   "For dates up to 15 May 2026, use the old FMCSA daily register.",
+   "ok",
+   "Correct when we checked. You’ll need it less as time passes."
+  ],
+  [
+   "2:18",
+   "Newer dates",
+   138,
+   "From 25 May 2026, go to motus.dot.gov and open the daily publications.",
+   "ok",
+   "This is the one to bookmark."
+  ],
+  [
+   "3:42",
+   "Who to call",
+   222,
+   "Only “Motor Carrier of Property (except Household Goods)”.",
+   "ok",
+   "Right. Skip brokers, freight forwarders, passenger companies and house movers."
+  ],
+  [
+   "6:27",
+   "Not brand-new",
+   387,
+   "Go back about four months. Newer companies often have no insurance yet.",
+   "ok",
+   "A sensible rule that saves many wasted calls."
+  ],
+  [
+   "7:32",
+   "The age of an MC",
+   452,
+   "Brokers count the age from the first load.",
+   "care",
+   "It’s normally counted from the day the authority was granted. Some brokers also want to see a recent inspection."
+  ]
+ ],
+ "blocks": [
+  [
+   "h",
+   "Download the list"
+  ],
+  [
+   "o",
+   [
+    "Go to motus.dot.gov.",
+    "Open Search, then Daily FMCSA Publications.",
+    "Tick “FMCSA Daily Register”.",
+    "Choose dates from about four months ago.",
+    "Download the list."
+   ]
+  ],
+  [
+   "p",
+   "You get the company name, DOT number, filing date, owner’s name and phone number. There’s nothing for 18 to 22 May 2026, probably because the system was changing."
+  ],
+  [
+   "p",
+   "If the site doesn’t open from Pakistan, use one paid VPN from a company you can name. Don’t use free extensions."
+  ],
+  [
+   "h",
+   "Clean the list before you call"
+  ],
+  [
+   "t",
+   [
+    "Check",
+    "Keep",
+    "Remove"
+   ],
+   [
+    [
+     "Type",
+     "Motor carrier of property",
+     "Broker, forwarder, passenger, household goods"
+    ],
+    [
+     "Status on SAFER",
+     "Authorised to work",
+     "Not authorised, or no MC"
+    ],
+    [
+     "Trucks",
+     "1 to 3",
+     "Large fleets"
+    ],
+    [
+     "Age",
+     "About 4 months or more",
+     "Less than 3 months"
+    ]
+   ]
+  ],
+  [
+   "x",
+   "From 200 names to a real list",
+   "You download 200 companies. 50 are brokers, movers or other types. 60 aren’t authorised. 30 are too big or have no phone. You’re left with 60 good names, which is one full day of calls."
+  ],
+  [
+   "h",
+   "Why not call the newest companies?"
+  ],
+  [
+   "p",
+   "They’re easier to talk to, because nobody has called them yet. But they often have no insurance or factoring, and many brokers refuse an MC that’s under 90 days old. You could win the client and then have nothing to book. Save their names, and call when they reach four months."
+  ],
+  [
+   "h",
+   "Make it a routine"
+  ],
+  [
+   "p",
+   "Do this once a week. Choose five days from about four months ago, clean the list, and you’ll have fresh names for the week. Always compare it with your do-not-call list before you dial."
+  ],
+  [
+   "c",
+   "A public number is still a person’s phone",
+   "Most of these are personal mobiles. Call between 8 am and 9 pm in their time zone, and stop when they ask you to."
+  ]
+ ],
+ "quiz": [
+  [
+   "Where is the new list?",
+   [
+    "On SAFER only",
+    "On motus.dot.gov",
+    "On DAT"
+   ],
+   1,
+   "Dates from 25 May 2026 are on Motus."
+  ],
+  [
+   "Which type do you call?",
+   [
+    "Broker",
+    "Passenger carrier",
+    "Motor carrier of property"
+   ],
+   2,
+   "They’re the ones who carry goods and need loads."
+  ],
+  [
+   "A company got its MC two weeks ago. What do you do?",
+   [
+    "Save it and call in a few months",
+    "Call it every day",
+    "Delete it forever"
+   ],
+   0,
+   "It probably has no insurance yet, and few brokers will use it."
+  ]
+ ],
+ "next": [
+  "Practise what to say when they answer.",
+  "Practise a call",
+  "practise-a-call"
+ ]
+}

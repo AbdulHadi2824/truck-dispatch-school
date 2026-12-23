@@ -1,0 +1,179 @@
+{
+ "read": "3 min read",
+ "intro": "Things go wrong after booking: long waits, cancelled loads, flat tyres. This lesson shows which problems the broker should pay for, and how to make sure it happens.",
+ "words": [
+  "TONU",
+  "Detention / layover",
+  "Lumper",
+  "FCFS",
+  "Rate con",
+  "BOL / POD"
+ ],
+ "marks": [
+  [
+   "5:06",
+   "Breakdowns",
+   306,
+   "Call the broker immediately. Don’t wait for hours hoping the truck will be fixed.",
+   "ok",
+   "Excellent advice. Bad news early is much easier to forgive."
+  ],
+  [
+   "7:21",
+   "Stay calm",
+   441,
+   "Don’t argue. An angry broker can damage your carrier’s name.",
+   "ok",
+   "True. Brokers share reports about carriers with each other."
+  ]
+ ],
+ "blocks": [
+  [
+   "h",
+   "Words for extra pay"
+  ],
+  [
+   "t",
+   [
+    "Word",
+    "When it happens",
+    "What to expect"
+   ],
+   [
+    [
+     "Detention",
+     "The driver waits too long at a warehouse",
+     "Often $25 to $75 an hour, after 2 free hours"
+    ],
+    [
+     "Layover",
+     "The driver is held until the next day",
+     "One payment for the day"
+    ],
+    [
+     "TONU",
+     "The truck was booked and the load is cancelled or wrong",
+     "About $100 to $250"
+    ],
+    [
+     "Lumper",
+     "Workers are paid to load or unload",
+     "The broker pays it back, with a receipt"
+    ],
+    [
+     "Driver assist",
+     "The driver helps to load or unload",
+     "A higher rate, agreed before booking"
+    ],
+    [
+     "Fuel advance",
+     "Part of the pay comes early, for fuel",
+     "30 to 50%, usually with a fee"
+    ]
+   ]
+  ],
+  [
+   "p",
+   "TONU is short for “truck ordered, not used”. These figures are typical, not fixed. What counts is what the contract says."
+  ],
+  [
+   "p",
+   "You’ll also see FCFS, “first come, first served”. There’s no appointment, so an early truck waits less."
+  ],
+  [
+   "h",
+   "If it isn’t written, it isn’t paid"
+  ],
+  [
+   "p",
+   "Before anyone signs the contract, ask: “Please add detention at $50 an hour after two hours, and $200 if the load is cancelled.” The best time to ask is when the broker still needs your truck."
+  ],
+  [
+   "x",
+   "A five-hour wait",
+   "The driver arrives at 9:00 am and leaves at 2:00 pm. That’s 5 hours. Take away the 2 free hours, and 3 are left. At $50 an hour, the broker owes $150. Without proof of the times, the broker may owe nothing."
+  ],
+  [
+   "h",
+   "How to get waiting time paid"
+  ],
+  [
+   "o",
+   [
+    "Get the hourly rate on the contract before booking.",
+    "Ask the driver to write the arrival time on the delivery paper and have the warehouse sign it.",
+    "Email the broker before the two free hours end: “The driver has been waiting since 9:00.”",
+    "Get the leaving time signed too.",
+    "Send both times with the invoice."
+   ]
+  ],
+  [
+   "p",
+   "For lumpers, the rule is shorter: no receipt, no refund."
+  ],
+  [
+   "h",
+   "When you have to cancel"
+  ],
+  [
+   "p",
+   "Pickup is at 10:00 and the truck breaks down at 7:00. Call the broker at 7:05, not at 9:30."
+  ],
+  [
+   "l",
+   [
+    "Say what happened, honestly.",
+    "Say sorry once.",
+    "Offer a real new time, such as tomorrow morning.",
+    "If that doesn’t work, offer to come off the load so they can find another truck."
+   ]
+  ],
+  [
+   "c",
+   "Give the true reason",
+   "If you invent an excuse and the broker finds out, a report on your carrier can stay visible to other brokers for a long time."
+  ],
+  [
+   "c",
+   "Take care with fuel advances",
+   "Thieves like them because the money moves early. The advance should go from the broker to the carrier. It should never pass through you."
+  ]
+ ],
+ "quiz": [
+  [
+   "The driver waited 5 hours, with 2 free, at $50 an hour. What is owed?",
+   [
+    "$250",
+    "$100",
+    "$150"
+   ],
+   2,
+   "5 − 2 = 3 paid hours, and 3 × $50 = $150."
+  ],
+  [
+   "When do you agree the waiting rate?",
+   [
+    "Before the contract is signed",
+    "After the driver has waited",
+    "With the invoice"
+   ],
+   0,
+   "Once you’ve signed, the broker has no reason to add it."
+  ],
+  [
+   "The truck breaks down three hours before pickup. What now?",
+   [
+    "Wait and see",
+    "Call the broker immediately",
+    "Turn off the phone"
+   ],
+   1,
+   "Three hours may be enough to find another truck."
+  ]
+ ],
+ "next": [
+  "Check whether a contract includes waiting pay.",
+  "Practise checking a contract",
+  "check-a-contract"
+ ]
+}

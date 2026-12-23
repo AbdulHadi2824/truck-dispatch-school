@@ -1,6 +1,6 @@
 import { Component } from 'react';
 import { Link } from 'react-router';
-import { D, L, WRITTEN } from '../lib/content.js';
+import { D, L } from '../lib/content.js';
 import { SEASONS } from '../lib/season.js';
 import { callTimes, clock, halfHourInPakistan, pakistanGap } from '../lib/time.js';
 import Weather from '../ui/Weather.jsx';
@@ -25,11 +25,7 @@ export default class Today extends Component {
     const raw = [
       [
         'Watch',
-        d.v.length
-          ? d.v.every((n) => WRITTEN[n])
-            ? 'Watch the video, then read the written lesson below it.'
-            : 'Watch the video and take short notes.'
-          : '',
+        d.v.length ? 'Watch the video, then read the written lesson below it.' : '',
         d.v,
       ],
       ['Look up', d.r],

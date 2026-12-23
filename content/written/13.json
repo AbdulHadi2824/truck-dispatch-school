@@ -1,0 +1,159 @@
+{
+ "read": "3 min read",
+ "intro": "A script gives you a path, so you don’t get lost on a call. This lesson takes the good parts of the video’s script and replaces the parts that aren’t true.",
+ "words": [
+  "Deadhead (DH)",
+  "OTR",
+  "MC / USDOT",
+  "RPM"
+ ],
+ "marks": [
+  [
+   "4:04",
+   "Speak slowly",
+   244,
+   "Clear English matters more than an American accent.",
+   "ok",
+   "Yes. Slow down a little more than feels natural."
+  ],
+  [
+   "8:27",
+   "Fake loads",
+   507,
+   "Some people invent a load so the owner says yes. The video says you shouldn’t.",
+   "stop",
+   "Never do it. The owner may turn down real work because of your lie."
+  ],
+  [
+   "13:50",
+   "The phone service",
+   830,
+   "RingCentral is the best. Keep the script on one half of the screen and the company record on the other.",
+   "care",
+   "The split screen is a good trick. Compare prices before you choose a phone service."
+  ],
+  [
+   "14:53",
+   "Real calls",
+   893,
+   "About 101 calls. One quick “no”, one text message and one trial.",
+   "ok",
+   "Useful, because it shows how many calls one “yes” really takes."
+  ]
+ ],
+ "blocks": [
+  [
+   "h",
+   "The honest script"
+  ],
+  [
+   "o",
+   [
+    "Open: “Hi, is this Marcus? My name’s Sara, I’m an independent dispatcher. It’s a sales call. Can I have 30 seconds?”",
+    "Ask: “Do you book your own loads, or do you work with a dispatcher?”",
+    "Find the problem: “What bothers you most? Low rates, empty miles, or the paperwork?”",
+    "Learn about the truck: “What are you driving? Which states do you like? Where are you now?”",
+    "Offer: “Let me find you one load. If you don’t like the rate, you owe nothing.”",
+    "Price: “My fee is 6%, after you’ve been paid.”",
+    "Next step: “Can I text you two options tomorrow at 9?”"
+   ]
+  ],
+  [
+   "p",
+   "Step 3 is the most important. When an owner tells you their problem, stop following the script and talk about it."
+  ],
+  [
+   "h",
+   "Replace these lines"
+  ],
+  [
+   "t",
+   [
+    "The video’s line",
+    "Why it’s a problem",
+    "Say this"
+   ],
+   [
+    [
+     "“Most of our drivers make $7,000 to $10,000 a week”",
+     "You have no drivers yet",
+     "“I’m just starting, so you’d get my full attention”"
+    ],
+    [
+     "“We run that route regularly”",
+     "You don’t",
+     "“I looked at that route this morning”"
+    ],
+    [
+     "“No contract”",
+     "It leaves you both unprotected",
+     "“A one-page agreement. Cancel any time”"
+    ],
+    [
+     "“Is there any reason to say no?”",
+     "It feels like a trap",
+     "“What would you like to know first?”"
+    ]
+   ]
+  ],
+  [
+   "h",
+   "If they already have a dispatcher"
+  ],
+  [
+   "p",
+   "Don’t criticise the other person. Ask, “Do they keep your truck busy?” If they pause, there may be a problem. Offer to be the backup: “If they’re ever full or on holiday, call me.” Then send a short message, and check in again in a month."
+  ],
+  [
+   "x",
+   "What 100 calls look like",
+   "You make 100 calls. About 5 to 15 people answer. Perhaps 5 have a real conversation. Expect 1 to 3 to agree to a trial. If you make 60 calls a day, that’s one possible trial every one or two days, and not every trial becomes a client."
+  ],
+  [
+   "p",
+   "The video says 30 to 40% of the people who answer become clients. Its own calls don’t show that, so use the lower numbers for your plan."
+  ],
+  [
+   "c",
+   "A trial still needs a written agreement",
+   "Free first loads are fine. But have a one-page agreement before you book anything. It protects the owner, and it shows that you’re working for the carrier."
+  ]
+ ],
+ "quiz": [
+  [
+   "What do you do when the owner starts describing a problem?",
+   [
+    "Return to the script",
+    "Stop and talk about it",
+    "Mention the price"
+   ],
+   1,
+   "The problem is the reason they may hire you."
+  ],
+  [
+   "You have no clients yet. What do you say?",
+   [
+    "“Our drivers make $10,000 a week”",
+    "“I can’t tell you”",
+    "“I’m just starting, so you’d get my full attention”"
+   ],
+   2,
+   "It’s true, and for some owners it’s an advantage."
+  ],
+  [
+   "100 calls. How many trials should you plan for?",
+   [
+    "1 to 3",
+    "10 to 20",
+    "30 to 40"
+   ],
+   0,
+   "A low plan keeps you going. A high one makes you stop in the first week."
+  ]
+ ],
+ "next": [
+  "Practise with an owner who asks hard questions.",
+  "Practise a call",
+  "practise-a-call"
+ ]
+}

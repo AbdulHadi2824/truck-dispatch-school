@@ -35,9 +35,7 @@ export default class Lesson extends Component {
       playing: s.playing,
       play: () => this.setState({ playing: true }),
       written: !!w,
-      unwritten: !w,
       pager,
-      samples: Object.keys(WRITTEN).map((k) => ({ l: L[k].l, t: L[k].t, to: '/lessons/' + k })),
       marks: [],
       at: {},
       chk: {},
@@ -203,21 +201,6 @@ export default class Lesson extends Component {
               </div>
             )}
           </div>
-          {v.unwritten && (
-            <section style={{ background: 'var(--panel)', borderRadius: '14px', padding: '24px' }}>
-              <h2 style={S.h2}>The written lesson is coming</h2>
-              <p style={{ ...S.text, marginTop: '6px' }}>
-                For now, watch the video and take notes. These lessons already have a full written version with examples and a quiz:
-              </p>
-              <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', marginTop: '16px' }}>
-                {v.samples.map((x, i_) => (
-                  <Link key={i_} to={x.to} style={{ ...S.btnPlain, textAlign: 'left', display: 'inline-block', textDecoration: 'none' }}>
-                    {x.l}: {x.t}
-                  </Link>
-                ))}
-              </div>
-            </section>
-          )}
           {v.written && (
             <>
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: '32px 56px', alignItems: 'flex-start' }}>

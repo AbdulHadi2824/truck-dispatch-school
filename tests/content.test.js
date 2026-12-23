@@ -32,7 +32,9 @@ test('days, topics and warnings are complete and point at real lessons', () => {
 
 test('written lessons are well formed', () => {
   const drills = ['pick-a-load', 'check-a-broker', 'check-a-contract', 'practise-a-call', 'flashcards'];
-  for (const f of fs.readdirSync(new URL('../content/written', import.meta.url))) {
+  const files = fs.readdirSync(new URL('../content/written', import.meta.url));
+  assert.equal(files.length, 34, 'every lesson needs a written version');
+  for (const f of files) {
     const w = read(`written/${f.replace('.json', '')}`);
     for (const x of w.words)
       assert.ok(

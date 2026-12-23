@@ -1,0 +1,173 @@
+{
+ "read": "3 min read",
+ "intro": "Every US trucking company is on a public list, so you never need to buy a list of clients. This lesson shows four free ways to find companies, and which ones are worth calling.",
+ "words": [
+  "MC / USDOT",
+  "COI"
+ ],
+ "marks": [
+  [
+   "0:31",
+   "By city",
+   31,
+   "Search a directory by place. Choose small towns, because carriers in big cities get too many calls.",
+   "ok",
+   "Clever and simple. Widen the search to 100 miles if you find too few."
+  ],
+  [
+   "4:59",
+   "New companies",
+   299,
+   "Open today’s list of new companies and call the ones marked C.",
+   "care",
+   "The list has moved since this video. Lesson 22 has the new steps, and explains why the newest companies aren’t the best ones to call."
+  ],
+  [
+   "6:35",
+   "Counting MC numbers",
+   395,
+   "Take one MC number, then try the next one down, and the next.",
+   "care",
+   "It works, but it’s slow. The other methods save you hours."
+  ],
+  [
+   "8:32",
+   "By date",
+   512,
+   "Choose a date about a year ago, and you get companies whose MC is a year old. More brokers will work with them.",
+   "ok",
+   "The most useful idea in the video."
+  ]
+ ],
+ "blocks": [
+  [
+   "h",
+   "Who is a good client for a beginner?"
+  ],
+  [
+   "t",
+   [
+    "Look for",
+    "Avoid",
+    "Why"
+   ],
+   [
+    [
+     "1 to 3 trucks",
+     "Big companies",
+     "Small owners need the help most"
+    ],
+    [
+     "MC about 4 to 12 months old",
+     "MC from last week",
+     "Many brokers won’t use a very new one"
+    ],
+    [
+     "Box truck, hotshot or flatbed",
+     "Cargo vans",
+     "There are very few loads for vans"
+    ],
+    [
+     "Allowed to work now",
+     "“Not authorized”",
+     "They can’t legally carry loads between states"
+    ],
+    [
+     "A small town",
+     "A big city",
+     "Fewer people call them"
+    ]
+   ]
+  ],
+  [
+   "h",
+   "Method 1: search by city"
+  ],
+  [
+   "o",
+   [
+    "Open CarrierSource and choose a small town, such as Brownwood, Texas.",
+    "Choose carriers only, then the type of truck.",
+    "Copy the MC number.",
+    "Look it up on SAFER for the phone number and the number of trucks.",
+    "Write it in your call list."
+   ]
+  ],
+  [
+   "h",
+   "Method 2: search by date"
+  ],
+  [
+   "p",
+   "FMCSA publishes a list of companies that got their authority on each day. Choose dates between about four and twelve months ago. These owners have had time to get insurance, and many have learned how hard it is to find loads while driving."
+  ],
+  [
+   "x",
+   "Build tomorrow’s list tonight",
+   "You want 60 calls. About half of the companies you look up won’t fit, so check 120. At one minute each, that’s two hours. Do it in the afternoon in Pakistan, before US offices open, and keep your calling hours for calling."
+  ],
+  [
+   "h",
+   "What to write down"
+  ],
+  [
+   "p",
+   "Company name, MC or DOT number, owner’s name, phone, state, truck type, number of trucks and time zone. Then add what happened when you called. The call log on this site has a place for that."
+  ],
+  [
+   "h",
+   "Call politely and legally"
+  ],
+  [
+   "l",
+   [
+    "Call between 8 am and 9 pm in their time zone.",
+    "Dial by hand. Automatic dialling to mobile phones has strict rules in the US.",
+    "Say who you are at the start.",
+    "If someone says “don’t call me again”, write it down and never call them again."
+   ]
+  ],
+  [
+   "c",
+   "Public papers are not permission",
+   "You may find a carrier’s MC letter online. Never send it to a broker as if they had hired you. That’s how identity thieves work, and it could end your career before it begins."
+  ]
+ ],
+ "quiz": [
+  [
+   "Which company would you call first?",
+   [
+    "200 trucks in Chicago",
+    "2 trucks in a small town, MC 8 months old",
+    "1 truck, MC from yesterday"
+   ],
+   1,
+   "It’s small, quiet enough to answer, and old enough for most brokers."
+  ],
+  [
+   "What does “Not authorized” mean on SAFER?",
+   [
+    "They can’t carry loads between states now",
+    "They’re very busy",
+    "They only want email"
+   ],
+   0,
+   "Skip them, because you couldn’t book them a legal load."
+  ],
+  [
+   "Someone asks you not to call again. What do you do?",
+   [
+    "Try next week",
+    "Call from another number",
+    "Put them on a do-not-call list"
+   ],
+   2,
+   "It’s the polite thing, and it keeps you out of legal trouble."
+  ]
+ ],
+ "next": [
+  "You’ve found a client. Practise the first call.",
+  "Practise a call",
+  "practise-a-call"
+ ]
+}

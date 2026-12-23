@@ -1,0 +1,160 @@
+{
+ "read": "3 min read",
+ "intro": "The video uses a free load board to find trucks that are looking for work right now. The idea is good. The way it signs up is not. Here is how to get the same result honestly.",
+ "words": [
+  "MC / USDOT",
+  "Deadhead (DH)",
+  "RPM"
+ ],
+ "marks": [
+  [
+   "1:14",
+   "The account type",
+   74,
+   "Sign up as “Shipper or Broker” so you can see the trucks.",
+   "stop",
+   "You’re neither. Acting as a broker without a licence is illegal in the US, so don’t start by calling yourself one."
+  ],
+  [
+   "2:18",
+   "A temporary email",
+   138,
+   "Use a throwaway email address, as often as you like.",
+   "stop",
+   "If you need to hide who you are, it’s a sign that you shouldn’t be doing it."
+  ],
+  [
+   "4:49",
+   "Reading truck sizes",
+   289,
+   "You can tell the kind of truck from its length and the weight it carries.",
+   "ok",
+   "Very useful. The table below is worth learning."
+  ],
+  [
+   "8:23",
+   "They answer more",
+   503,
+   "These owners get fewer sales calls, so more of them pick up.",
+   "ok",
+   "Probably true. The checks below also find active owners."
+  ],
+  [
+   "8:40",
+   "Guessing by name",
+   520,
+   "If the name sounds South Asian, try Urdu.",
+   "care",
+   "A name doesn’t tell you a person’s language. Start in English, and change only if they do."
+  ]
+ ],
+ "blocks": [
+  [
+   "h",
+   "Read a truck from its numbers"
+  ],
+  [
+   "t",
+   [
+    "Listed as",
+    "Length and weight",
+    "What it really is"
+   ],
+   [
+    [
+     "Flatbed",
+     "Carries up to about 15,000 lb",
+     "A hotshot"
+    ],
+    [
+     "Flatbed",
+     "48 to 53 ft, 38,000 to 47,000 lb",
+     "A full-size flatbed"
+    ],
+    [
+     "Refrigerated",
+     "About 20 ft, 9,000 to 10,000 lb",
+     "A refrigerated box truck"
+    ],
+    [
+     "Refrigerated",
+     "53 ft",
+     "A full-size refrigerated trailer"
+    ]
+   ]
+  ],
+  [
+   "p",
+   "You’ll use this on every load board. If you call a hotshot owner about a 40,000 lb load, they’ll know you’re new."
+  ],
+  [
+   "h",
+   "Why “active” matters"
+  ],
+  [
+   "p",
+   "Many companies on the public list have stopped working. An active owner has a truck, insurance and a driver, and needs a load this week. If you call 60 active owners, you’ll have better conversations than if you call 200 random ones."
+  ],
+  [
+   "h",
+   "Find active owners honestly"
+  ],
+  [
+   "o",
+   [
+    "Look up the company on SAFER. Check that it’s authorised to work.",
+    "Look at its inspections. A truck that was inspected in the last few months is really on the road.",
+    "Check the date of its last update. Recent is better.",
+    "Ask Doft whether a dispatcher can have an account, and what it allows you to see. If they say yes, use your real name and email.",
+    "Look at Facebook groups where owners post that they’re looking for loads. Read the group’s rules first."
+   ]
+  ],
+  [
+   "x",
+   "Two companies, one choice",
+   "Company A has 2 trucks and 3 inspections since the summer. Company B has 2 trucks, no inspections, and its last update was three years ago. Call A. B may not exist any more."
+  ],
+  [
+   "c",
+   "Your account can disappear overnight",
+   "If the site discovers false details, it can ban you, and you lose every name you saved there. Keep your own list, built from public records."
+  ]
+ ],
+ "quiz": [
+  [
+   "A flatbed carries up to 14,000 lb. What is it?",
+   [
+    "A full-size flatbed",
+    "A hotshot",
+    "A refrigerated truck"
+   ],
+   1,
+   "Full-size flatbeds carry about 38,000 to 47,000 lb."
+  ],
+  [
+   "How can you tell that a company is active?",
+   [
+    "A nice logo",
+    "An old MC number",
+    "Recent inspections"
+   ],
+   2,
+   "Trucks are inspected on the road, so a recent one means they’re working."
+  ],
+  [
+   "The site asks if you’re a shipper or a broker. You’re neither. What do you do?",
+   [
+    "Ask whether dispatchers can join",
+    "Choose broker",
+    "Use a false email"
+   ],
+   0,
+   "Tell the truth, and let them decide."
+  ]
+ ],
+ "next": [
+  "Learn the truck types and words with flashcards.",
+  "Open flashcards",
+  "flashcards"
+ ]
+}

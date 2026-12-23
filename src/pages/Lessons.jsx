@@ -1,6 +1,6 @@
 import { Component } from 'react';
 import { Link } from 'react-router';
-import { BLURB, L, WRITTEN, minutes } from '../lib/content.js';
+import { BLURB, L, minutes } from '../lib/content.js';
 import S from '../ui/styles.js';
 
 export default class Lessons extends Component {
@@ -44,7 +44,7 @@ export default class Lessons extends Component {
           rg: d ? 'var(--sign)' : now ? 'var(--warn)' : 'var(--mute)',
           bd: now ? 'var(--sign)' : 'transparent',
           sc: d ? 'var(--go)' : 'var(--mute)',
-          s: min(n) + (d ? ', finished' : now ? ', suggested next' : '') + (WRITTEN[n] ? '. Written lesson ready' : ''),
+          s: min(n) + (d ? ', finished' : now ? ', suggested next' : ''),
         };
       }),
     })).filter((g) => g.r.length);
