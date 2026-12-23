@@ -5,14 +5,15 @@ import TERMS from '../../content/words.json';
 import TOOLS from '../../content/tools.json';
 import TOPICS from '../../content/topics.json';
 import WARNINGS from '../../content/warnings.json';
-import w9 from '../../content/written/9.json';
-import w15 from '../../content/written/15.json';
-import w18 from '../../content/written/18.json';
 
 export { BLURB, D, L, TERMS, TOOLS, TOPICS, WARNINGS };
 
-// Full written lessons, by lesson number.
-export const WRITTEN = { 9: w9, 15: w15, 18: w18 };
+// Full written lessons, by lesson number. Every file in content/written is picked up by itself.
+export const WRITTEN = Object.fromEntries(
+  Object.entries(import.meta.glob('../../content/written/*.json', { eager: true, import: 'default' })).map(
+    ([path, lesson]) => [Number(path.match(/(\d+)\.json$/)[1]), lesson],
+  ),
+);
 
 export const minutes = (duration) =>
   Math.max(1, Math.round(duration.split(':').reduce((total, part) => total * 60 + Number(part), 0) / 60));

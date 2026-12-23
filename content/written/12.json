@@ -1,0 +1,216 @@
+{
+ "read": "3 min read",
+ "intro": "Before a broker gives your carrier a first load, it asks for a form called a carrier packet. This lesson shows how to fill one in quickly, and who should sign it.",
+ "words": [
+  "MC / USDOT",
+  "COI",
+  "Double brokering",
+  "NOA"
+ ],
+ "marks": [
+  [
+   "0:09",
+   "What it’s for",
+   9,
+   "Brokers use the packet to check that a carrier can be trusted with their freight.",
+   "ok",
+   "Correct. It’s usually a one-time form for each broker."
+  ],
+  [
+   "3:24",
+   "What to have open",
+   204,
+   "Keep the MC letter, the W-9 and the insurance certificate open while you fill it in.",
+   "ok",
+   "Good habit. Copy from the papers, never from memory."
+  ],
+  [
+   "6:20",
+   "Be fast",
+   380,
+   "A broker will give the load to a carrier whose packet is already finished.",
+   "ok",
+   "True. Prepare the answers in advance so you can be fast and careful."
+  ],
+  [
+   "9:21",
+   "The signature",
+   561,
+   "Type the owner’s name, create a signature for the owner, and put it on the form.",
+   "stop",
+   "Never do this. Signing as another person without written permission is forgery."
+  ],
+  [
+   "11:57",
+   "The initials",
+   717,
+   "Put your work name’s initials in the boxes and sign as “Owner”.",
+   "stop",
+   "Never do this either. It makes the contract false, and lawyers will look at it first if goods are lost."
+  ]
+ ],
+ "blocks": [
+  [
+   "h",
+   "What a packet asks"
+  ],
+  [
+   "t",
+   [
+    "Section",
+    "Where to find the answer",
+    "Watch for"
+   ],
+   [
+    [
+     "Company name, address, tax number",
+     "W-9",
+     "Spell it exactly as written"
+    ],
+    [
+     "MC and DOT numbers",
+     "MC letter",
+     "One wrong digit stops the process"
+    ],
+    [
+     "Insurance",
+     "Insurance certificate",
+     "Check that it hasn’t expired"
+    ],
+    [
+     "Trucks and trailer types",
+     "Ask the owner",
+     "V is van, F is flatbed, SD is step deck, HS is hotshot"
+    ],
+    [
+     "Preferred states and routes",
+     "Ask the owner",
+     "This helps the broker call you first"
+    ],
+    [
+     "Payment",
+     "Notice of assignment or voided check",
+     "Never both"
+    ]
+   ]
+  ],
+  [
+   "p",
+   "Some packets are PDF files. You can fill them in with the free Adobe Acrobat Reader. Others are online links that may expire quickly, so open them when you have time to finish."
+  ],
+  [
+   "h",
+   "Who signs"
+  ],
+  [
+   "p",
+   "The packet is a contract. It says who pays if goods are damaged or stolen. Only the carrier, or someone the carrier has allowed in writing, can sign it."
+  ],
+  [
+   "o",
+   [
+    "Fill in every field except the signatures and initials.",
+    "Send it to the owner by an e-signing service. It takes them a minute on their phone.",
+    "Check the signed copy, then send it to the broker."
+   ]
+  ],
+  [
+   "x",
+   "If the owner wants you to sign",
+   "Get a written permission first, called a limited power of attorney. Then sign with your own real name: “Sara Khan, authorised agent for Hollis Hauling LLC”. Never write the owner’s name yourself."
+  ],
+  [
+   "h",
+   "Read it before anyone signs"
+  ],
+  [
+   "p",
+   "The video scrolls past the long text and says there’s nothing in it. There often is. Look for these:"
+  ],
+  [
+   "t",
+   [
+    "Words to find",
+    "What they mean",
+    "Why it matters"
+   ],
+   [
+    [
+     "Back-solicitation",
+     "You can’t work directly with the broker’s customer",
+     "Breaking it can mean a large penalty"
+    ],
+    [
+     "Double brokering",
+     "The carrier can’t give the load to another company",
+     "It’s grounds for not paying"
+    ],
+    [
+     "Chargeback",
+     "The broker can take money off the payment",
+     "Ask when and how much"
+    ],
+    [
+     "Payment terms",
+     "How many days until payment",
+     "30 days is common"
+    ],
+    [
+     "Claims",
+     "Who pays for lost or damaged goods",
+     "Check it against the insurance"
+    ]
+   ]
+  ],
+  [
+   "c",
+   "Tell the owner about anything unusual",
+   "You’re not a lawyer, so don’t explain what a clause means legally. Point to it and say, “Please read this part before you sign.”"
+  ],
+  [
+   "h",
+   "Make a master sheet"
+  ],
+  [
+   "p",
+   "For each carrier, keep one page with all the answers above. You’ll fill in a packet in five minutes instead of thirty, and you won’t need to rush the reading."
+  ]
+ ],
+ "quiz": [
+  [
+   "Who can sign the packet?",
+   [
+    "Any dispatcher",
+    "The owner, or someone with written permission",
+    "Whoever is fastest"
+   ],
+   1,
+   "It’s a contract that binds the carrier."
+  ],
+  [
+   "You have written permission. How do you sign?",
+   [
+    "With the owner’s name",
+    "With your work nickname",
+    "With your own real name, as agent for the carrier"
+   ],
+   2,
+   "It shows honestly who signed and why."
+  ],
+  [
+   "Where do you find the company’s tax number?",
+   [
+    "On the W-9",
+    "On the load board",
+    "On the insurance certificate"
+   ],
+   0,
+   "Copy it exactly as it’s written there."
+  ]
+ ],
+ "next": [
+  "Find three mistakes in a contract.",
+  "Practise checking a contract",
+  "check-a-contract"
+ ]
+}

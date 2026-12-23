@@ -1,0 +1,182 @@
+{
+ "read": "3 min read",
+ "intro": "Brokers won’t give a load to a company they can’t check. This lesson explains the four papers every carrier needs, and how to keep them safe.",
+ "words": [
+  "COI",
+  "NOA",
+  "MC / USDOT",
+  "Factoring"
+ ],
+ "marks": [
+  [
+   "0:16",
+   "The four papers",
+   16,
+   "W-9, MC letter, insurance certificate, and either a voided check or a notice of assignment.",
+   "ok",
+   "Correct. Ask for all four on the day a carrier joins you."
+  ],
+  [
+   "1:02",
+   "The W-9",
+   62,
+   "The tax form shows the owner’s name, address and tax number.",
+   "care",
+   "Correct, but the video shows a real one on screen. Never show or share these numbers."
+  ],
+  [
+   "2:44",
+   "Insurance",
+   164,
+   "Brokers check the insurance because it protects their goods.",
+   "ok",
+   "True. Ask the insurance agent to send the certificate directly to the broker."
+  ],
+  [
+   "4:40",
+   "Factoring",
+   280,
+   "Brokers pay after about 30 days. A factoring company pays the carrier in a day or two and keeps 3 to 5%.",
+   "ok",
+   "Correct, and very common with small carriers."
+  ],
+  [
+   "6:06",
+   "The notice",
+   366,
+   "The notice of assignment tells the broker to pay the factoring company.",
+   "ok",
+   "Important. If the carrier has one, always send it."
+  ]
+ ],
+ "blocks": [
+  [
+   "h",
+   "The four papers"
+  ],
+  [
+   "t",
+   [
+    "Paper",
+    "What it shows",
+    "Why the broker wants it"
+   ],
+   [
+    [
+     "W-9",
+     "The company’s legal name, address and tax number",
+     "To pay the right company"
+    ],
+    [
+     "MC letter",
+     "The company is allowed to move freight for others",
+     "To check it’s legal"
+    ],
+    [
+     "Insurance certificate (COI)",
+     "Who insures the truck and goods, and for how much",
+     "To be covered if something goes wrong"
+    ],
+    [
+     "Voided check or notice of assignment (NOA)",
+     "Where the money should go",
+     "To pay the right account"
+    ]
+   ]
+  ],
+  [
+   "p",
+   "A voided check is a bank check with “void” written across it. Nobody can use it to take money, but it shows the account details."
+  ],
+  [
+   "h",
+   "How factoring works"
+  ],
+  [
+   "p",
+   "Many small carriers can’t wait 30 days for their money. They sell the invoice to a factoring company, which pays them quickly and collects from the broker later."
+  ],
+  [
+   "x",
+   "A $2,000 load with a 5% factoring fee",
+   "The factoring company pays the carrier $1,900 in a day or two. About 30 days later, the broker pays the factoring company the full $2,000. The carrier gives up $100 to get the money sooner."
+  ],
+  [
+   "c",
+   "If there’s a factoring company, the money goes there",
+   "Send the notice of assignment, not a voided check. If the broker pays the carrier by mistake, the factoring company still wants its money, and your carrier may have to pay twice."
+  ],
+  [
+   "h",
+   "Check the papers when you receive them"
+  ],
+  [
+   "o",
+   [
+    "The company name is spelled the same on all four.",
+    "The MC and DOT numbers match what SAFER shows.",
+    "The insurance hasn’t expired. Most brokers ask for $1,000,000 of liability cover and $100,000 for the goods.",
+    "The address is the same, or the owner can explain why not."
+   ]
+  ],
+  [
+   "h",
+   "Keep them safe"
+  ],
+  [
+   "p",
+   "A tax number and bank details are everything a thief needs. These papers belong to someone who trusted you."
+  ],
+  [
+   "l",
+   [
+    "Keep them in one folder that’s locked with two-step login.",
+    "Send them only to brokers you have checked.",
+    "Never show them on a shared screen, in a group chat or in a video.",
+    "Delete them if the carrier stops working with you and asks you to."
+   ]
+  ],
+  [
+   "c",
+   "Never change a paper, not even a date",
+   "If something is wrong or old, ask the owner or the insurance agent for a new one. Editing an insurance certificate or a check is fraud."
+  ]
+ ],
+ "quiz": [
+  [
+   "The carrier uses a factoring company. What do you send the broker?",
+   [
+    "A voided check",
+    "The notice of assignment",
+    "Your own bank details"
+   ],
+   1,
+   "It tells the broker to pay the factoring company."
+  ],
+  [
+   "A $2,000 load has a 5% factoring fee. What does the carrier get now?",
+   [
+    "$2,000",
+    "$1,950",
+    "$1,900"
+   ],
+   2,
+   "$2,000 × 0.05 = $100, so $1,900 is left."
+  ],
+  [
+   "The insurance certificate expired yesterday. What do you do?",
+   [
+    "Ask the agent for a new one",
+    "Change the date",
+    "Send it anyway"
+   ],
+   0,
+   "Editing it is fraud, and sending an old one can lose the load."
+  ]
+ ],
+ "next": [
+  "Learn these words with flashcards.",
+  "Open flashcards",
+  "flashcards"
+ ]
+}

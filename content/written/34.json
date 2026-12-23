@@ -1,0 +1,172 @@
+{
+ "read": "3 min read",
+ "intro": "Winter doesn’t stop trucking, but it changes it. This lesson explains the holiday gap, and gives you two checks that are worth doing for every load, all year.",
+ "words": [
+  "Deadhead (DH)",
+  "Backhaul",
+  "ELD / HOS"
+ ],
+ "marks": [
+  [
+   "1:16",
+   "The holidays",
+   76,
+   "Most shippers and drivers stop from about 23 December to 5 or 10 January. Sales calls in that time annoy people.",
+   "ok",
+   "Correct. Use the gap to study."
+  ],
+  [
+   "4:10",
+   "Savings",
+   250,
+   "Have at least three months of money saved. Don’t sell something to pay for one month.",
+   "ok",
+   "Good advice. Six months is safer."
+  ],
+  [
+   "4:57",
+   "The winter market",
+   297,
+   "A two-day trip can take four. Fewer trucks go north, so pay there goes up. Refrigerated trailers are needed to stop goods freezing.",
+   "ok",
+   "True, and useful to know when you agree a price."
+  ],
+  [
+   "6:28",
+   "Two checks before booking",
+   388,
+   "Look for loads out of the delivery city, then check the weather in each state on the way.",
+   "ok",
+   "The best advice in the video. Do it for every load."
+  ],
+  [
+   "10:35",
+   "Free market prices",
+   635,
+   "DAT Trendlines is free. A ratio of zero means equal loads and trucks.",
+   "care",
+   "The site is useful, but equal numbers give a ratio of 1. Zero means there are no loads."
+  ]
+ ],
+ "blocks": [
+  [
+   "h",
+   "When to start"
+  ],
+  [
+   "p",
+   "If you’re studying alone, you can start any day. Keep the holidays for learning, and begin your sales calls after about 5 to 10 January. If you plan to rent an office and pay staff, wait until the holidays are over, because those costs don’t stop when the phones do."
+  ],
+  [
+   "h",
+   "Check 1: can the truck get out again?"
+  ],
+  [
+   "p",
+   "Before you accept a load, search for loads that start in the delivery city. If there are few, the truck may wait for days or drive away empty."
+  ],
+  [
+   "x",
+   "Two cities from the video",
+   "Grand Junction, Colorado, had only 8 loads going out, and they paid badly. Logansport, Indiana, had plenty. A load to Grand Junction would have to pay much more to be worth it."
+  ],
+  [
+   "h",
+   "Check 2: is the road safe?"
+  ],
+  [
+   "o",
+   [
+    "Put the trip into Google Maps and write down the states it crosses.",
+    "Check the weather in each state for the day the truck will be there.",
+    "Check the state’s own road report. Most states have a site or phone line called 511.",
+    "In the mountains, ask the driver whether they carry snow chains. Some roads require them.",
+    "Add extra time, and tell the broker before you agree the delivery."
+   ]
+  ],
+  [
+   "h",
+   "What changes in winter"
+  ],
+  [
+   "t",
+   [
+    "What",
+    "What happens",
+    "What you do"
+   ],
+   [
+    [
+     "Trip times",
+     "Two days can become three or four",
+     "Ask for a later delivery"
+    ],
+    [
+     "Northern loads",
+     "Fewer trucks want to go, so pay rises",
+     "Ask for more money"
+    ],
+    [
+     "Southern states",
+     "Work continues almost as normal",
+     "Good for a careful start"
+    ],
+    [
+     "Refrigerated trailers",
+     "They keep goods warm enough not to freeze",
+     "Expect more of these loads"
+    ]
+   ]
+  ],
+  [
+   "h",
+   "Read the free market numbers"
+  ],
+  [
+   "p",
+   "DAT Trendlines shows average prices for the main trailer types, with no sign-up. It also shows how many loads there are for each truck. A ratio of 1 means one load for every truck. A ratio of 5 means five loads are waiting for each truck, so you can ask for more."
+  ],
+  [
+   "c",
+   "Never push a driver into bad weather",
+   "If the driver says the road isn’t safe, the truck stops. Tell the broker straight away. A late load is much cheaper than a crash."
+  ]
+ ],
+ "quiz": [
+  [
+   "When do most sales calls work badly?",
+   [
+    "23 December to about 10 January",
+    "All winter",
+    "Every Monday"
+   ],
+   0,
+   "Shippers and drivers are on holiday, and calls annoy them."
+  ],
+  [
+   "What does a load-to-truck ratio of 1 mean?",
+   [
+    "No loads",
+    "One load for each truck",
+    "Ten trucks for each load"
+   ],
+   1,
+   "Above 1 there are more loads than trucks, which helps you ask for more."
+  ],
+  [
+   "You find few loads out of the delivery city. What do you do?",
+   [
+    "Take it, more will appear",
+    "Ignore it",
+    "Ask for enough to cover driving out empty"
+   ],
+   2,
+   "The truck has to leave somehow, and empty miles cost money."
+  ]
+ ],
+ "next": [
+  "Pick between four loads and check where they lead.",
+  "Practise picking a load",
+  "pick-a-load"
+ ]
+}

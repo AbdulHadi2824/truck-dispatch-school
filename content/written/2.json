@@ -1,0 +1,155 @@
+{
+ "read": "3 min read",
+ "intro": "You need an email account that you use only for work. This lesson shows how to make one that brokers trust and thieves can’t open.",
+ "words": [
+  "Rate con",
+  "Double brokering"
+ ],
+ "marks": [
+  [
+   "0:23",
+   "A new profile",
+   23,
+   "In Chrome, add a new profile and create a new Google account in it.",
+   "ok",
+   "Good. A separate profile keeps your work and private life apart."
+  ],
+  [
+   "1:36",
+   "Your details",
+   96,
+   "Enter any name and any date of birth that makes you over 18.",
+   "stop",
+   "Use your real details. If Google asks you to prove who you are, false ones can lock you out of every contract you have."
+  ],
+  [
+   "2:06",
+   "The address",
+   126,
+   "Use your name followed by .dispatch, for example name.dispatch at Gmail.",
+   "ok",
+   "Clear and easy to say on the phone."
+  ],
+  [
+   "2:54",
+   "Password and recovery",
+   174,
+   "Set a password, confirm your phone and add a recovery email.",
+   "care",
+   "Also turn on two-step login. The video doesn’t mention it, and it’s the most important setting."
+  ]
+ ],
+ "blocks": [
+  [
+   "h",
+   "Why you need a separate account"
+  ],
+  [
+   "p",
+   "Your work inbox will hold contracts, tax forms and bank details that belong to other people. If it’s mixed with your personal email, one mistake can expose everything. A separate account is also easier to search, and looks more professional to brokers."
+  ],
+  [
+   "h",
+   "Set it up in ten minutes"
+  ],
+  [
+   "o",
+   [
+    "In Chrome, click your profile picture and add a new profile. Name it “Dispatch”.",
+    "Create a Google account in that profile, with your real name and date of birth.",
+    "Choose an address that’s short and easy to spell aloud.",
+    "Set a long password that you don’t use anywhere else. A password manager can remember it for you.",
+    "Add your own phone number and a recovery email.",
+    "Turn on two-step verification in the security settings, and save the backup codes somewhere safe."
+   ]
+  ],
+  [
+   "h",
+   "Choose a good address"
+  ],
+  [
+   "t",
+   [
+    "Address",
+    "Good or bad",
+    "Why"
+   ],
+   [
+    [
+     "sara.dispatch, at Gmail",
+     "Good",
+     "Short, clear, says what you do"
+    ],
+    [
+     "truckking_786_best, at Gmail",
+     "Bad",
+     "Hard to spell, looks careless"
+    ],
+    [
+     "sara@yourcompany.example",
+     "Best, later",
+     "Your own web address earns more trust"
+    ]
+   ]
+  ],
+  [
+   "p",
+   "Many brokers are careful with free Gmail addresses, because thieves use them too. When you have a client, buy your own web address. It costs little and it makes you look serious."
+  ],
+  [
+   "h",
+   "The name people see"
+  ],
+  [
+   "p",
+   "Your account must have your real name behind it, but you can choose the name that appears when you send an email. A short form is fine. Use your full real name on anything you sign."
+  ],
+  [
+   "x",
+   "A simple signature",
+   "Sara, independent dispatcher for Hollis Hauling (MC 000000). Phone and text: your US number. Working hours: 8 am to 6 pm Eastern. It tells the broker who you are, whom you work for and how to reach you."
+  ],
+  [
+   "c",
+   "Emails about money need a phone call",
+   "If a message says “our bank details have changed” or “log in here to see the contract”, stop. Phone the company on a number you already know. Dispatch inboxes are a favourite target for thieves."
+  ]
+ ],
+ "quiz": [
+  [
+   "Which details do you give Google?",
+   [
+    "A made-up name",
+    "Your real name and date of birth",
+    "The carrier’s details"
+   ],
+   1,
+   "If you must prove who you are, only real details will work."
+  ],
+  [
+   "What protects your inbox most?",
+   [
+    "A new theme",
+    "A long signature",
+    "Two-step login"
+   ],
+   2,
+   "A thief who has your password still can’t get in."
+  ],
+  [
+   "An email says the carrier’s bank details changed. What do you do?",
+   [
+    "Update them",
+    "Phone the carrier on a number you know",
+    "Reply and ask"
+   ],
+   1,
+   "The email itself may be from the thief, so a reply proves nothing."
+  ]
+ ],
+ "next": [
+  "Practise spotting a false email.",
+  "Practise checking a broker",
+  "check-a-broker"
+ ]
+}

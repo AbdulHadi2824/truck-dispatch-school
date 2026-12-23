@@ -39,6 +39,15 @@ test('written lessons are well formed', () => {
         words.some(([term]) => term === x),
         `${f}: ${x}`,
       );
+    const length = lessons[f.replace('.json', '')].d.split(':').reduce((a, b) => a * 60 + Number(b), 0);
+    for (const [label, , seconds, , level] of w.marks) {
+      assert.ok(['ok', 'care', 'stop'].includes(level), `${f}: ${level}`);
+      assert.equal(label.split(':').reduce((a, b) => a * 60 + Number(b), 0), seconds, f);
+      assert.ok(seconds < length, `${f}: ${label} is after the end of the video`);
+    }
+    for (const [head, rows] of w.blocks.filter(([t]) => t === 't').map(([, h, r]) => [h, r]))
+      assert.ok(head.length === 3 && rows.every((r) => r.length === 3), `${f}: tables need three columns`);
+    assert.equal(w.quiz.length, 3, f);
     for (const [, options, answer, why] of w.quiz) assert.ok(options[answer] && why, f);
     assert.ok(
       w.blocks.every(([t]) => ['h', 'p', 'l', 'o', 't', 'x', 'c', 'post'].includes(t)),

@@ -1,0 +1,194 @@
+{
+ "read": "3 min read",
+ "intro": "This lesson shows the whole business in one picture: where the money comes from, how a load is booked, and how to look up any trucking company for free.",
+ "words": [
+  "Rate con",
+  "MC / USDOT",
+  "RPM"
+ ],
+ "marks": [
+  [
+   "0:54",
+   "English",
+   54,
+   "If you can’t speak English, you have no place in this industry. Your accent will improve with practice.",
+   "ok",
+   "Harsh but useful. Clear speech matters more than an American accent."
+  ],
+  [
+   "2:05",
+   "Your pay",
+   125,
+   "Dispatchers usually get 3 to 10% of each load, agreed when the carrier hires you.",
+   "ok",
+   "Correct. Write the percentage into a short agreement."
+  ],
+  [
+   "3:12",
+   "Booking a load",
+   192,
+   "Open the posting, call the broker, agree the details, send the contract to the driver, follow the truck, then ask for payment.",
+   "ok",
+   "This is the right order. Learn it by heart."
+  ],
+  [
+   "5:25",
+   "The money example",
+   325,
+   "A carrier does 4 to 6 loads a week, so more than PKR 100,000 a week is possible.",
+   "care",
+   "Only with a busy truck and a client you already have. Expect weeks or months of unpaid calling first."
+  ],
+  [
+   "7:32",
+   "Looking up a company",
+   452,
+   "Search SAFER by company name, MC or DOT number to see the address, phone and number of trucks.",
+   "ok",
+   "Free, public and very useful. Use it for every company you deal with."
+  ],
+  [
+   "9:26",
+   "Codes C, P and B",
+   566,
+   "Call only companies marked C. The ones marked P or B are brokers.",
+   "care",
+   "P doesn’t mean broker. Open the company’s record and read its type before you skip it."
+  ]
+ ],
+ "blocks": [
+  [
+   "h",
+   "Where the money goes"
+  ],
+  [
+   "p",
+   "Everyone in the chain takes a part of what the shipper pays."
+  ],
+  [
+   "x",
+   "The shipper pays $2,400",
+   "The broker keeps $400 and offers the load at $2,000. The carrier moves it for $2,000. At 6%, the carrier pays you $120."
+  ],
+  [
+   "p",
+   "Your fee comes from the carrier’s $2,000. You never see the broker’s share, so don’t expect the broker to tell you what the shipper paid."
+  ],
+  [
+   "h",
+   "Judge a load by the mile"
+  ],
+  [
+   "p",
+   "A big total can hide a bad load. Divide the pay by all the miles the truck drives, including the empty miles to reach the pickup. The result is the rate per mile."
+  ],
+  [
+   "t",
+   [
+    "Load",
+    "Total miles",
+    "Rate per mile"
+   ],
+   [
+    [
+     "$2,000",
+     "1,000",
+     "$2.00"
+    ],
+    [
+     "$2,000",
+     "1,400",
+     "$1.43"
+    ],
+    [
+     "$900",
+     "400",
+     "$2.25"
+    ]
+   ]
+  ],
+  [
+   "p",
+   "The $900 load is the smallest, but it pays the best for each mile."
+  ],
+  [
+   "h",
+   "How a load gets booked"
+  ],
+  [
+   "o",
+   [
+    "Choose a load on a load board, such as DAT, Truckstop or 123Loadboard.",
+    "Call the broker. Confirm it’s still available, then ask about times, weight and price.",
+    "Check that the broker is real. Lesson 18 shows you how.",
+    "The broker checks your carrier’s papers.",
+    "The broker emails the rate con, the contract for this load. Compare it with your notes.",
+    "Send the details to the driver, and watch the pickup and delivery times.",
+    "When the goods are delivered, make sure the signed delivery paper goes back to the broker."
+   ]
+  ],
+  [
+   "p",
+   "The video leaves out step 3. Never skip it."
+  ],
+  [
+   "h",
+   "Look up any company in one minute"
+  ],
+  [
+   "p",
+   "Every US trucking company has a USDOT number, and most also have an MC number. They work like an ID. On SAFER, open “Company Snapshot” and search by number or name. You’ll see:"
+  ],
+  [
+   "l",
+   [
+    "Whether it’s a carrier or a broker",
+    "Whether it’s allowed to work",
+    "Its address and phone number",
+    "How many trucks and drivers it has"
+   ]
+  ],
+  [
+   "c",
+   "Part of this video is out of date",
+   "The daily list of new companies moved to a government site called Motus in May 2026. Lesson 22 shows the new steps."
+  ]
+ ],
+ "quiz": [
+  [
+   "The shipper pays $2,400 and the load is posted at $2,000. What is 6% for you?",
+   [
+    "$144",
+    "$120",
+    "$24"
+   ],
+   1,
+   "Your share comes from what the carrier is paid: $2,000 × 0.06 = $120."
+  ],
+  [
+   "Which load pays best per mile?",
+   [
+    "$2,000 for 1,400 miles",
+    "$2,000 for 1,000 miles",
+    "$900 for 400 miles"
+   ],
+   2,
+   "$900 ÷ 400 = $2.25 a mile. The others pay $1.43 and $2.00."
+  ],
+  [
+   "What does an MC number do?",
+   [
+    "Identifies a trucking company",
+    "Shows the price of a load",
+    "Tracks the truck"
+   ],
+   0,
+   "You can use it on SAFER to check who you’re dealing with."
+  ]
+ ],
+ "next": [
+  "Now work out the real pay on four sample loads.",
+  "Practise picking a load",
+  "pick-a-load"
+ ]
+}

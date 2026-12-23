@@ -1,0 +1,214 @@
+{
+ "read": "3 min read",
+ "intro": "Load boards show states as two letters, and pickup times are always local. This lesson gives you all 48 states, their time zones and the mistakes to avoid.",
+ "words": [
+  "Rate con",
+  "BOL / POD"
+ ],
+ "marks": [
+  [
+   "0:06",
+   "Four time zones",
+   6,
+   "Eastern, Central, Mountain and Pacific. Each one is an hour behind the one before.",
+   "ok",
+   "Correct. Learn them in this order, from right to left on the map."
+  ],
+  [
+   "1:43",
+   "Regions",
+   103,
+   "Drivers talk about regions. Oklahoma and Arkansas are in the Midwest.",
+   "care",
+   "Regions are useful, but those two are usually called the South. Ask the driver which states they mean."
+  ],
+  [
+   "2:16",
+   "Two-letter codes",
+   136,
+   "Contracts and load boards show only two letters. Without them, survival will be hard.",
+   "ok",
+   "True. Use the flashcards every day this week."
+  ],
+  [
+   "4:18",
+   "The confusing ones",
+   258,
+   "Most mistakes happen with states that start with A or M.",
+   "ok",
+   "Study those twelve separately."
+  ],
+  [
+   "4:59",
+   "A time map",
+   299,
+   "Use a website that shows the time in each state when you point at it.",
+   "ok",
+   "Handy. For an appointment, search for the time in the city itself."
+  ]
+ ],
+ "blocks": [
+  [
+   "h",
+   "The time zones"
+  ],
+  [
+   "p",
+   "When it’s 12:30 in New York, it’s 11:30 in Chicago, 10:30 in Denver and 9:30 in Los Angeles."
+  ],
+  [
+   "t",
+   [
+    "Zone",
+    "States",
+    "Split states, mostly in this zone"
+   ],
+   [
+    [
+     "Eastern",
+     "CT, DE, GA, ME, MD, MA, NH, NJ, NY, NC, OH, PA, RI, SC, VT, VA, WV",
+     "FL, IN, KY, MI"
+    ],
+    [
+     "Central",
+     "AL, AR, IL, IA, LA, MN, MS, MO, OK, WI",
+     "KS, NE, ND, SD, TN, TX"
+    ],
+    [
+     "Mountain",
+     "AZ, CO, MT, NM, UT, WY",
+     "ID"
+    ],
+    [
+     "Pacific",
+     "CA, NV, WA",
+     "OR"
+    ]
+   ]
+  ],
+  [
+   "p",
+   "You won’t work with Alaska or Hawaii, because trucks can’t drive there from the other states in a normal trip."
+  ],
+  [
+   "c",
+   "Check the city, not the state",
+   "Some states have two time zones. El Paso, Texas, is an hour behind Dallas, Texas. Most of Arizona also doesn’t change its clocks in summer. Search “time in El Paso” before you agree an appointment."
+  ],
+  [
+   "h",
+   "The states people mix up"
+  ],
+  [
+   "t",
+   [
+    "Code",
+    "State",
+    "Don’t confuse with"
+   ],
+   [
+    [
+     "AL",
+     "Alabama",
+     "AK, Alaska"
+    ],
+    [
+     "AR",
+     "Arkansas",
+     "AZ, Arizona"
+    ],
+    [
+     "MI",
+     "Michigan",
+     "MN, Minnesota"
+    ],
+    [
+     "MS",
+     "Mississippi",
+     "MO, Missouri"
+    ],
+    [
+     "MA",
+     "Massachusetts",
+     "MD, Maryland"
+    ],
+    [
+     "ME",
+     "Maine",
+     "MT, Montana"
+    ]
+   ]
+  ],
+  [
+   "h",
+   "Pakistan time"
+  ],
+  [
+   "p",
+   "Pakistan is 10 hours ahead of New York in winter and 9 hours ahead in summer. The US changes its clocks in March and November. Pakistan doesn’t."
+  ],
+  [
+   "x",
+   "2:30 pm in Denver, in winter",
+   "Denver is two hours behind New York, so it’s 4:30 pm there. Add 10 hours for Pakistan: 2:30 am the next day. If a pickup is at that time, you need to be awake at 2:30 in the morning."
+  ],
+  [
+   "h",
+   "Big freight cities to know"
+  ],
+  [
+   "p",
+   "Atlanta, Chicago, Dallas, Houston, Memphis, Indianapolis, Los Angeles, Laredo and Savannah. These cities send out many loads, so a truck that delivers there can usually find another."
+  ],
+  [
+   "h",
+   "A plan for this week"
+  ],
+  [
+   "o",
+   [
+    "Learn 12 states a day with the flashcards.",
+    "On day 5, repeat only the A and M states.",
+    "Label a blank US map from memory.",
+    "Convert five random US times to Pakistan time."
+   ]
+  ]
+ ],
+ "quiz": [
+  [
+   "It’s 1 pm in New York. What time is it in Los Angeles?",
+   [
+    "10 am",
+    "11 am",
+    "4 pm"
+   ],
+   0,
+   "Los Angeles is three hours behind New York."
+  ],
+  [
+   "Which state is MO?",
+   [
+    "Montana",
+    "Missouri",
+    "Mississippi"
+   ],
+   1,
+   "Montana is MT and Mississippi is MS."
+  ],
+  [
+   "A pickup is in El Paso, Texas. How do you check the time?",
+   [
+    "Use Dallas time",
+    "Use Eastern time",
+    "Look up El Paso itself"
+   ],
+   2,
+   "Texas has two time zones, and El Paso is in Mountain time."
+  ]
+ ],
+ "next": [
+  "Learn the states with flashcards.",
+  "Open flashcards",
+  "flashcards"
+ ]
+}

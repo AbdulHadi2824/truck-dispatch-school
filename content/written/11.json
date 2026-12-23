@@ -1,0 +1,198 @@
+{
+ "read": "3 min read",
+ "intro": "Finding a load is only one part of the job. This lesson covers all five duties, so you know what a truck owner is paying you for.",
+ "words": [
+  "ELD / HOS",
+  "BOL / POD",
+  "Rate con",
+  "COI"
+ ],
+ "marks": [
+  [
+   "0:18",
+   "Planning the route",
+   18,
+   "Find the load and also the load back. Avoid towns with no freight, heavy traffic and toll roads.",
+   "ok",
+   "Good advice. A load back is called a backhaul."
+  ],
+  [
+   "0:52",
+   "Signing the contract",
+   52,
+   "You fill in the forms, sign the rate con and send the driver the address.",
+   "care",
+   "Sign only if the carrier gave you written permission, and only with your own name, “as agent for” the carrier."
+  ],
+  [
+   "1:44",
+   "Following the truck",
+   104,
+   "Know when it’s loaded, how far away it is and when it has delivered. Keep the broker updated.",
+   "ok",
+   "Correct. A short message at each step stops most angry calls."
+  ],
+  [
+   "2:34",
+   "Keeping it legal",
+   154,
+   "Keep inspections and insurance up to date, and don’t let the driver drive more than 10 hours.",
+   "care",
+   "The duty is right but the number is wrong. The limit is 11 driving hours inside a 14-hour window."
+  ],
+  [
+   "5:44",
+   "Two sets of papers",
+   344,
+   "Some papers belong to the carrier and some belong to the load.",
+   "ok",
+   "A helpful way to sort your folders."
+  ]
+ ],
+ "blocks": [
+  [
+   "h",
+   "The five duties"
+  ],
+  [
+   "o",
+   [
+    "Plan. Find a good load, and a good load home.",
+    "Communicate. You talk to the broker so the driver can drive.",
+    "Track. Know where the truck is, and tell people before they ask.",
+    "Handle papers. Forms, contracts and proof of delivery.",
+    "Keep it legal. Driving hours, inspections and insurance."
+   ]
+  ],
+  [
+   "p",
+   "Many dispatchers forget the fifth. If you do it well, owners will want to keep you."
+  ],
+  [
+   "h",
+   "Driving hours you must know"
+  ],
+  [
+   "p",
+   "US drivers can’t drive as long as they like. These limits apply to most drivers of large trucks:"
+  ],
+  [
+   "t",
+   [
+    "Rule",
+    "Limit",
+    "What it means for you"
+   ],
+   [
+    [
+     "Driving",
+     "11 hours",
+     "Then the driver must stop"
+    ],
+    [
+     "Working day",
+     "14 hours",
+     "All driving must fit inside this window, including waiting time"
+    ],
+    [
+     "Rest before the next shift",
+     "10 hours",
+     "This is where the video’s “10” comes from"
+    ],
+    [
+     "Break",
+     "30 minutes",
+     "After 8 hours of driving"
+    ],
+    [
+     "Week",
+     "60 or 70 hours",
+     "Depends on the carrier’s schedule"
+    ]
+   ]
+  ],
+  [
+   "x",
+   "Can this load arrive legally?",
+   "The pickup is at 8 am and the delivery is 700 miles away. At about 55 miles an hour, that’s almost 13 hours of driving. The driver can’t do it in one day. Ask for delivery the next afternoon."
+  ],
+  [
+   "c",
+   "Never push a tired driver",
+   "Pressuring a driver to break these limits is illegal and dangerous. A late load costs money. A crash can cost lives."
+  ],
+  [
+   "h",
+   "Sort your papers into two folders"
+  ],
+  [
+   "t",
+   [
+    "Folder",
+    "Papers",
+    "When you use it"
+   ],
+   [
+    [
+     "Carrier",
+     "W-9, authority letter, insurance certificate, payment details",
+     "When a broker checks the carrier"
+    ],
+    [
+     "Load",
+     "Broker’s form, rate con, delivery paper, invoice",
+     "For each trip"
+    ]
+   ]
+  ],
+  [
+   "p",
+   "Lesson 4 explains the carrier’s papers, and lesson 6 explains the load papers."
+  ],
+  [
+   "h",
+   "What good communication sounds like"
+  ],
+  [
+   "p",
+   "Tell the broker when the driver arrives, when the truck is loaded, if anything is late, and when it’s delivered. Keep each message to one line: “Loaded at 10:20 am, on the way, on time for tomorrow at 9.”"
+  ]
+ ],
+ "quiz": [
+  [
+   "How many hours can most drivers drive before a long rest?",
+   [
+    "10",
+    "11",
+    "14"
+   ],
+   1,
+   "11 driving hours, inside a 14-hour working window."
+  ],
+  [
+   "A delivery needs 13 hours of driving by tonight. What do you do?",
+   [
+    "Book it and hope",
+    "Ask the driver to hurry",
+    "Ask for a later delivery"
+   ],
+   2,
+   "One driver can’t do it legally in a day."
+  ],
+  [
+   "Who can sign a rate con?",
+   [
+    "Any dispatcher",
+    "Someone with the carrier’s written permission",
+    "The broker, for the carrier"
+   ],
+   1,
+   "The contract binds the carrier, so the carrier must have agreed to it in writing."
+  ]
+ ],
+ "next": [
+  "Compare a contract with your call notes.",
+  "Practise checking a contract",
+  "check-a-contract"
+ ]
+}

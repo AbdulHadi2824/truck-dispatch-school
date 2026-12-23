@@ -1,0 +1,194 @@
+{
+ "read": "3 min read",
+ "intro": "A dispatcher finds loads for truck owners and looks after everything until they are paid. This lesson explains who is involved, how you earn, and how to set up your computer safely.",
+ "words": [
+  "MC / USDOT",
+  "Rate con",
+  "BOL / POD"
+ ],
+ "marks": [
+  [
+   "1:02",
+   "The job",
+   62,
+   "You find freight for US truck owners. When a load is delivered and paid, the owner gives you a share, usually 4 to 10%.",
+   "ok",
+   "Right. Later lessons mostly quote 4 to 8%, so plan on the lower half."
+  ],
+  [
+   "1:42",
+   "A $4,000 example",
+   102,
+   "One load from New York to California pays $4,000. At 10% you earn $400.",
+   "care",
+   "This is a best case. A box truck load often pays around $1,000, and 6% of that is $60."
+  ],
+  [
+   "2:48",
+   "The four people",
+   168,
+   "The shipper owns the goods, the broker posts the load, the dispatcher books it, and the carrier moves it.",
+   "ok",
+   "Learn these four words first. Every later lesson uses them."
+  ],
+  [
+   "3:34",
+   "Your English",
+   214,
+   "You only need to understand and be understood. Grammar doesn’t matter.",
+   "care",
+   "Later videos say the opposite: good spoken English decides whether you succeed. Believe those."
+  ],
+  [
+   "6:28",
+   "A work name",
+   388,
+   "Pick a name such as Tom or Michael for calls and email.",
+   "care",
+   "A nickname on calls is common. Use your real name on accounts, contracts and payments."
+  ],
+  [
+   "9:01",
+   "Free VPN extensions",
+   541,
+   "Install three free VPN extensions, because they often stop working.",
+   "stop",
+   "Don’t. An extension can read what you do in the browser, and you’ll be handling tax and bank papers. Use one reputable paid VPN if you need one."
+  ]
+ ],
+ "blocks": [
+  [
+   "h",
+   "The four people in every load"
+  ],
+  [
+   "t",
+   [
+    "Who",
+    "What they do",
+    "Who pays them"
+   ],
+   [
+    [
+     "Shipper",
+     "Owns the goods and needs them moved",
+     "Its own customers"
+    ],
+    [
+     "Broker",
+     "Finds a truck for the shipper and posts the load online",
+     "The shipper"
+    ],
+    [
+     "Carrier",
+     "Owns the truck and moves the goods",
+     "The broker"
+    ],
+    [
+     "Dispatcher (you)",
+     "Finds and books loads for the carrier",
+     "The carrier"
+    ]
+   ]
+  ],
+  [
+   "p",
+   "You work for the carrier, not the broker. That matters. Your job is to get the carrier a good price and protect them from bad loads."
+  ],
+  [
+   "h",
+   "Follow one load from start to finish"
+  ],
+  [
+   "o",
+   [
+    "A shipper asks a broker to move some goods.",
+    "The broker posts the load on a website called a load board.",
+    "You see it, phone the broker and agree a price.",
+    "The broker sends a contract for the load, called a rate confirmation or rate con.",
+    "The driver collects the goods and delivers them.",
+    "The broker pays the carrier, and the carrier pays you your share."
+   ]
+  ],
+  [
+   "h",
+   "What you really earn"
+  ],
+  [
+   "x",
+   "A $1,100 load at 6%",
+   "$1,100 × 0.06 = $66 for you. With four loads like that in a week, you earn $264. But this only starts once a truck owner has agreed to work with you."
+  ],
+  [
+   "p",
+   "Before that, you earn nothing. Finding the first client often takes one to three months of calling."
+  ],
+  [
+   "h",
+   "Two different skills"
+  ],
+  [
+   "p",
+   "Dispatch means finding loads, booking them, following the truck and handling the papers. Sales means phoning truck owners and winning their trust. Learn dispatch first. On a sales call, owners will ask you questions that only a trained dispatcher can answer."
+  ],
+  [
+   "h",
+   "Set up your computer"
+  ],
+  [
+   "l",
+   [
+    "A laptop or PC that runs Windows 10 or 11 without slowing down",
+    "A separate browser profile used only for work",
+    "Bookmarks for your email, Google Maps and FMCSA’s SAFER site, where you can look up any US trucking company",
+    "A headset with a microphone"
+   ]
+  ],
+  [
+   "p",
+   "SAFER sometimes blocks visitors from outside the US. If that happens, use one paid VPN from a company you can name."
+  ],
+  [
+   "c",
+   "Don’t install free VPN extensions",
+   "In December 2025, researchers reported that one of the free extensions named in this video was collecting its users’ private AI chats. Remove any you already have."
+  ]
+ ],
+ "quiz": [
+  [
+   "Who does a dispatcher work for?",
+   [
+    "The broker",
+    "The carrier",
+    "The shipper"
+   ],
+   1,
+   "The carrier hires you and pays you. The broker is on the other side of the price."
+  ],
+  [
+   "A load pays $1,100 and your fee is 6%. What do you earn?",
+   [
+    "$66",
+    "$110",
+    "$183"
+   ],
+   0,
+   "$1,100 × 0.06 = $66, and only after the carrier has been paid."
+  ],
+  [
+   "Which should you learn first?",
+   [
+    "Sales calls",
+    "How to rent a company",
+    "Dispatch work"
+   ],
+   2,
+   "Owners ask questions on the first call. You need to know the job to answer them."
+  ]
+ ],
+ "next": [
+  "Learn the words of the job with flashcards.",
+  "Open flashcards",
+  "flashcards"
+ ]
+}

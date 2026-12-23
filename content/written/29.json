@@ -1,0 +1,178 @@
+{
+ "read": "3 min read",
+ "intro": "Here is the whole journey in seven steps, from an empty desk to your first payment. The video gives five steps. This lesson adds two that protect you.",
+ "words": [
+  "Rate con",
+  "BOL / POD",
+  "COI"
+ ],
+ "marks": [
+  [
+   "1:03",
+   "Equipment",
+   63,
+   "You need a laptop, internet of at least 20 Mbps, a US phone service, a headset and later a load board.",
+   "ok",
+   "A fair list. Buy the phone service only when you’re ready to call."
+  ],
+  [
+   "3:54",
+   "A company",
+   234,
+   "You need a way to receive money more than you need a US company. You can also rent one.",
+   "stop",
+   "The first part is right. Don’t rent a company. Its owner would control your money, your tax record and perhaps your client."
+  ],
+  [
+   "4:36",
+   "Finding a client",
+   276,
+   "Call truck owners, or use any other method that works.",
+   "ok",
+   "Correct. Lessons 7 and 22 show where to find them."
+  ],
+  [
+   "5:42",
+   "Doing the work",
+   342,
+   "Send the driver options, let the driver choose, then book, follow the truck and handle the papers.",
+   "ok",
+   "Good. The driver should always agree before you book."
+  ],
+  [
+   "6:39",
+   "Getting paid",
+   399,
+   "Send your bill once a week, usually on Friday. Never ask before the load is delivered.",
+   "ok",
+   "Good habits. Don’t let unpaid weeks build up."
+  ]
+ ],
+ "blocks": [
+  [
+   "h",
+   "The seven steps"
+  ],
+  [
+   "o",
+   [
+    "Learn the job. Finish the 30-day plan and pass the topic tests.",
+    "Set up your tools: laptop, internet, headset and a separate work email.",
+    "Set up a way to be paid, in your own name.",
+    "Call truck owners until one agrees to a trial.",
+    "Sign a short agreement with that carrier. The video leaves this out.",
+    "Find loads, check each broker, and book. The video leaves out the checking.",
+    "Send your bill every week."
+   ]
+  ],
+  [
+   "h",
+   "What to buy, and when"
+  ],
+  [
+   "t",
+   [
+    "Item",
+    "When",
+    "About how much"
+   ],
+   [
+    [
+     "Laptop and internet",
+     "Now",
+     "What you already have, if it’s fast enough"
+    ],
+    [
+     "Headset with microphone",
+     "Now",
+     "PKR 3,000 to 4,000"
+    ],
+    [
+     "US phone service with texting",
+     "When you pass the topic tests",
+     "Part of about PKR 35,000 a month"
+    ],
+    [
+     "Paid load board",
+     "Once you have a client",
+     "From $59 a month for an official DAT account"
+    ],
+    [
+     "US company (LLC)",
+     "Not in your first year",
+     "PKR 100,000 to 150,000, plus yearly paperwork"
+    ]
+   ]
+  ],
+  [
+   "h",
+   "The agreement comes before the first load"
+  ],
+  [
+   "p",
+   "Without a written agreement, you have no proof that the carrier hired you or agreed to your fee. US rules also look for one when they decide whether you’re a dispatcher or an unlicensed broker. One page is enough. It should say:"
+  ],
+  [
+   "l",
+   [
+    "Both names, and the carrier’s MC or DOT number",
+    "That you work for the carrier and you are not a broker",
+    "That the carrier approves every load",
+    "Your percentage, and the day it’s due",
+    "That brokers pay the carrier directly",
+    "That either side can cancel in writing at any time"
+   ]
+  ],
+  [
+   "p",
+   "Ask a lawyer to check it before you use it for real."
+  ],
+  [
+   "x",
+   "Your first weekly bill",
+   "Your carrier finished three loads this week: $900, $1,100 and $700. That’s $2,700. At 6%, your bill is $162. List the three load numbers so the owner can check it quickly."
+  ],
+  [
+   "c",
+   "Check the broker every time",
+   "Fake brokers steal freight and money. Run the five checks in lesson 18 before every booking, even when you’re in a hurry."
+  ]
+ ],
+ "quiz": [
+  [
+   "What must you have before the first load?",
+   [
+    "A US company",
+    "A written agreement with the carrier",
+    "A paid course"
+   ],
+   1,
+   "It proves who hired you, for what fee."
+  ],
+  [
+   "When do you buy a paid load board?",
+   [
+    "On day one",
+    "Never",
+    "When you have a client"
+   ],
+   2,
+   "Until then, free boards are enough for learning."
+  ],
+  [
+   "Three loads pay $900, $1,100 and $700. What is 6%?",
+   [
+    "$162",
+    "$270",
+    "$126"
+   ],
+   0,
+   "$2,700 × 0.06 = $162."
+  ]
+ ],
+ "next": [
+  "Practise the five broker checks.",
+  "Practise checking a broker",
+  "check-a-broker"
+ ]
+}
